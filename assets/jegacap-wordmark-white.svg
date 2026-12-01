@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 490.551 83.997">
+  <defs>
+    <linearGradient id="linear-gradient" x1="281.695" y1="72.057" x2="341.813" y2="11.94" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00f0ff"/>
+      <stop offset=".173" stop-color="#00ebfc"/>
+      <stop offset=".353" stop-color="#00dff5"/>
+      <stop offset=".535" stop-color="#00caea"/>
+      <stop offset=".719" stop-color="#00adda"/>
+      <stop offset=".903" stop-color="#0088c5"/>
+      <stop offset="1" stop-color="#0072b9"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="354.774" y1="84.177" x2="414.892" y2="24.059" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="413.964" y1="67.888" x2="480.142" y2="1.71" xlink:href="#linear-gradient"/>
+  </defs>
+  <path d="M12.12,83.997L0,71.878v-12h12v7.08l5.28,5.279h13.919l5.28-5.279V0h12v71.878l-12.12,12.119H12.12Z" fill="#fff"/>
+  <path d="M64.079,83.997V0h55.678v11.76h-43.678v24.359h31.679v11.76h-31.679v24.358h43.678v11.76h-55.678Z" fill="#fff"/>
+  <path d="M143.877,83.997l-12.119-12.119V12.12l12.119-12.12h36.238l12.119,12.12v11.999h-11.999v-7.079l-5.28-5.28h-25.918l-5.28,5.28v49.918l5.28,5.279h31.198v-20.879h-11.999v-11.76h23.998v44.398h-48.357Z" fill="#fff"/>
+  <path d="M255.114,83.997v-24.359h-36.479v24.359h-11.999V24.239L230.875,0h12l24.238,24.239v59.758h-11.999ZM255.114,29.159l-17.399-17.399h-1.68l-17.399,17.399v18.72h36.479v-18.72Z" fill="#fff"/>
+  <path d="M293.635,83.997l-12.119-12.119V12.12l12.119-12.12h36.238l12.119,12.12v11.999h-11.999v-7.079l-5.28-5.28h-25.918l-5.28,5.28v49.918l5.28,5.279h25.918l5.28-5.279v-7.08h11.999v12l-12.119,12.119h-36.238Z" fill="url(#linear-gradient)"/>
+  <path d="M403.072,83.997v-24.359h-36.479v24.359h-12V24.239L378.833,0h12l24.239,24.239v59.758h-12ZM403.072,29.159l-17.399-17.399h-1.68l-17.399,17.399v18.72h36.479v-18.72Z" fill="url(#linear-gradient-2)"/>
+  <path d="M442.072,55.198v28.799h-11.999V0h48.358l12.119,12.12v30.959l-12.119,12.119h-36.359ZM478.551,17.04l-5.279-5.28h-31.199v31.679h31.199l5.279-5.279v-21.119Z" fill="url(#linear-gradient-3)"/>
+</svg>

@@ -23,7 +23,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
 <style>
 /* VOICE: warm first-person greeting, then a plain factual record a stranger can check
    IDEA: a service record laid out as one continuous timeline you can search and open
@@ -204,9 +204,10 @@ mark{background:rgba(127,178,217,.28);color:inherit;border-radius:3px;padding:0 
 .citem.jcard .btn{color:#fff;border-color:#2A2F35}
 .citem.jcard .btn:hover{border-color:#39FF14}
 .jlogo{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
-.jlogo b{display:block;font:600 18px/1.1 Inter,system-ui,sans-serif;letter-spacing:.02em;color:#fff}
-.jlogo b em{font-style:normal;color:#39FF14}
-.jlogo small{display:block;margin-top:3px;font:500 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:#39FF14}
+.jlogo>span{display:flex;flex-direction:column;justify-content:center;gap:3px}
+.jlogo b{display:block;font:400 18px/1.1 'Chakra Petch','Share Tech Mono',monospace;letter-spacing:.07em;color:#fff}
+.jlogo b em{font-style:normal;color:#00FF41}
+.jlogo small{display:block;font:400 10.5px/1 'Chakra Petch','Share Tech Mono',monospace;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:#00FF41;text-shadow:0 0 8px rgba(0,255,65,.12)}
 .note{margin:24px 0 0;font-size:15px;color:var(--mute)}
 
 
@@ -452,7 +453,7 @@ header.compact .who strong{font-size:20px}
       <div>
         <div class="clist">
           <div class="citem"><span>General and media</span><a href="mailto:gobi@jegasec.com">gobi@jegasec.com</a><button type="button" class="btn" data-copy="gobi@jegasec.com">Copy</button></div>
-          <div class="citem jcard"><a class="jlogo" href="https://jegasec.com/" aria-label="JEGASEC website"><img src="assets/jegasec-logo.svg" alt="" width="28" height="28"><span><b>JEGA<em>SEC</em></b><small>Australian engineered</small></span></a><span>JEGASEC business</span><a href="mailto:hello@jegasec.com">hello@jegasec.com</a><button type="button" class="btn" data-copy="hello@jegasec.com">Copy</button></div>
+          <div class="citem jcard"><a class="jlogo" href="https://jegasec.com/" aria-label="JEGASEC website"><img src="assets/jegasec-logo.svg" alt="" width="30" height="30"><span><b>JEGA<em>SEC</em></b><small>Australian engineered</small></span></a><span>JEGASEC business</span><a href="mailto:hello@jegasec.com">hello@jegasec.com</a><button type="button" class="btn" data-copy="hello@jegasec.com">Copy</button></div>
           <div class="citem"><span>LinkedIn</span><a href="https://www.linkedin.com/in/gobi-jegarajasingham/">linkedin.com/in/gobi-jegarajasingham</a><a class="btn" href="https://www.linkedin.com/in/gobi-jegarajasingham/">Open ↗</a></div>
           <div class="citem"><span>Code</span><a href="https://github.com/gobijega">github.com/gobijega</a><a class="btn" href="https://github.com/gobijega">Open ↗</a></div>
         </div>

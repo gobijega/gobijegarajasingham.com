@@ -21,7 +21,7 @@
 <meta property="og:title" content="Gobi Jegarajasingham">
 <meta property="og:description" content="Technology entrepreneur and veteran, co-founder and CEO of JEGASEC, Monash law student and SES volunteer from Dandenong North, Victoria.">
 <meta property="og:url" content="https://gobijegarajasingham.com/">
-<meta property="og:image" content="https://gobijegarajasingham.com/assets/og.jpg?v=2">
+<meta property="og:image" content="https://gobijegarajasingham.com/assets/og.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Gobi Jegarajasingham, technology entrepreneur, co-founder and CEO of JEGASEC">
@@ -30,7 +30,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Gobi Jegarajasingham">
 <meta name="twitter:description" content="Technology entrepreneur and veteran, co-founder and CEO of JEGASEC, Monash law student and SES volunteer from Dandenong North, Victoria.">
-<meta name="twitter:image" content="https://gobijegarajasingham.com/assets/og.jpg?v=2">
+<meta name="twitter:image" content="https://gobijegarajasingham.com/assets/og.jpg?v=3">
 <meta name="twitter:image:alt" content="Gobi Jegarajasingham, technology entrepreneur, co-founder and CEO of JEGASEC">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -46,7 +46,7 @@
 <style>
 @font-face{font-family:Newsreader;font-style:normal;font-weight:400 500;font-display:swap;src:url(assets/fonts/newsreader.woff2) format('woff2')}
 @font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/fonts/inter.woff2) format('woff2')}
-:root{--paper:#fff;--ink:#15191E;--soft:#48505A;--line:#DCE1E7;--harbour:#17466F;--deep:#123754;--mist:#C9DBEA;--serif:Newsreader,Georgia,"Times New Roman",serif}
+:root{--paper:#fff;--ink:#15191E;--soft:#48505A;--line:#DCE1E7;--serif:Newsreader,Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
@@ -56,7 +56,7 @@ img{display:block}
 a{color:inherit}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:2px}
 .in{max-width:1180px;margin:0 auto;padding-inline:clamp(20px,4vw,56px)}
-.link{color:var(--harbour);font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;display:inline-flex;align-items:center;min-height:44px}
+.link{color:var(--ink);font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;display:inline-flex;align-items:center;min-height:44px}
 .link:hover{text-decoration-thickness:2px}
 
 /* Header */
@@ -68,15 +68,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid cur
 .nav a:hover,.nav a[aria-current]{color:var(--ink);text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:1px}
 .menu{display:none}
 
-/* Opening: the portrait stands on the community band */
+/* Opening: the portrait stands on the first rule */
+.hero{border-bottom:1px solid var(--line)}
 .hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(24px,5vw,72px);align-items:end}
 .hero .words{align-self:center;padding:56px 0 72px}
 h1{font:400 clamp(46px,6.1vw,76px)/1 var(--serif);letter-spacing:-.025em}
 .lede{margin-top:26px;font:400 clamp(23px,2.3vw,28px)/1.35 var(--serif);max-width:25em}
 .sub{margin-top:18px;color:var(--soft);max-width:34em}
 .acts{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--harbour);color:#fff;font:500 16px/1 Inter,system-ui,sans-serif;text-decoration:none;border:0;border-radius:4px;cursor:pointer}
-.btn:hover{background:var(--deep)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--ink);color:#fff;font:500 16px/1 Inter,system-ui,sans-serif;text-decoration:none;border:0;border-radius:4px;cursor:pointer}
+.btn:hover{background:#000}
 .hero img{width:100%;height:auto;aspect-ratio:4/4.75;object-fit:cover;object-position:50% 100%}
 
 /* Sections */
@@ -89,17 +90,13 @@ section.s + section.s{border-top:1px solid var(--line)}
 .soft{color:var(--soft)}
 .big{font:400 clamp(22px,2.1vw,26px)/1.45 var(--serif);max-width:31em}
 
-.band{background:var(--deep);color:#fff}
-.band .soft{color:var(--mist)}
-.band .link{color:#fff}
-.band h3{font-size:clamp(26px,2.6vw,32px);line-height:1.22;font-weight:400}
-.band h2,.hero h1{text-wrap:balance}
+.case h3{font-size:clamp(26px,2.6vw,32px);line-height:1.22;font-weight:400}
 .case p{margin-top:16px;max-width:38em}
 .case .link{margin-top:10px}
-.give{margin-top:48px;padding-top:36px;border-top:1px solid rgba(255,255,255,.22)}
+.give{margin-top:48px;padding-top:36px;border-top:1px solid var(--line)}
 .give .pair{align-items:start}
 .org{display:flex;align-items:center;gap:14px}
-.org img{width:44px;height:44px;border-radius:4px;background:#fff;flex:none}
+.org img{width:44px;height:44px;border-radius:4px;flex:none}
 .org b{font-weight:500;display:block;line-height:1.35}
 .org span span{font-size:15px;line-height:1.4}
 .give h4,.bg h3{margin:0 0 18px}
@@ -126,7 +123,7 @@ section.s + section.s{border-top:1px solid var(--line)}
 .reads a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 32px;align-items:baseline;padding:24px 0;border-top:1px solid var(--line);text-decoration:none}
 .reads li:last-child a{border-bottom:1px solid var(--line)}
 .reads b{font:400 clamp(23px,2.2vw,28px)/1.25 var(--serif)}
-.reads a:hover b{color:var(--harbour);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.reads a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
 .reads .soft{font-size:15px}
 .reads .src{grid-column:1}
 .reads time{grid-column:2;grid-row:1;font-size:15px;color:var(--soft);white-space:nowrap}
@@ -169,7 +166,7 @@ footer .in{padding-block:28px 40px}
   .reads time{grid-column:1;grid-row:auto}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.top,.acts{display:none}.band{background:none;color:inherit}.band .soft,.band .link{color:inherit}}
+@media print{.top,.acts{display:none}}
 </style>
 </head>
 <body>
@@ -177,7 +174,7 @@ footer .in{padding-block:28px 40px}
   <a class="name" href="#top">Gobi Jegarajasingham</a>
   <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav class="nav" id="nav" aria-label="Primary">
-    <a href="#community">Community</a><a href="#work">Work</a><a href="#background">Background</a><a href="#writing">Writing</a><a href="#contact">Contact</a>
+    <a href="#community">Community</a><a href="#work">Work</a><a href="#writing">Writing</a><a href="#background">Background</a><a href="#contact">Contact</a>
   </nav>
 </div></header>
 
@@ -192,7 +189,7 @@ footer .in{padding-block:28px 40px}
   <img src="assets/gobi-portrait.jpg" srcset="assets/gobi-portrait-480.webp 480w, assets/gobi-portrait-720.webp 720w, assets/gobi-portrait-900.webp 900w" sizes="(max-width:900px) 300px, 400px" alt="Portrait of Gobi Jegarajasingham in a dark suit and white shirt" width="900" height="1125" fetchpriority="high">
 </div></div>
 
-<section class="s band" id="community"><div class="in cols">
+<section class="s" id="community"><div class="in cols">
   <h2>Community</h2>
   <div>
     <div class="case">
@@ -219,6 +216,14 @@ footer .in{padding-block:28px 40px}
   </div>
 </div></section>
 
+<section class="s" id="writing"><div class="in cols">
+  <h2>Writing</h2>
+  <ul class="reads">
+    <li><a href="https://www.aspistrategist.org.au/australian-research-needs-to-be-protected-like-critical-infrastructure/"><b>Australian research needs to be protected like critical infrastructure</b><span class="soft src">The Strategist, Australian Strategic Policy Institute</span><time datetime="2026-10-16">16 October 2026</time></a></li>
+    <li><a href="https://www.linkedin.com/pulse/unlocking-junior-engineering-talent-australian-force-jegarajasingham-alvic/"><b>Unlocking Junior Engineering Talent in the Australian Defence Force</b><span class="soft src">LinkedIn article</span><time datetime="2026-10-04">4 October 2026</time></a></li>
+  </ul>
+</div></section>
+
 <section class="s" id="background"><div class="in cols">
   <h2>Background</h2>
   <div class="bg">
@@ -230,14 +235,6 @@ footer .in{padding-block:28px 40px}
     <div><h3>Memberships</h3>
       <ul class="mem"><li><b>Greater Dandenong Chamber of Commerce</b><span class="soft">Community member</span></li><li><b>Australian Tamil Chamber of Commerce</b><span class="soft">Student member</span></li><li><b>Law Institute of Victoria</b><span class="soft">Student member</span></li><li><b>Asian Australian Lawyers Association</b><span class="soft">Student member</span></li><li><b>Australian Computer Society</b><span class="soft">Associate</span></li><li><b>IEEE</b><span class="soft">Member</span></li></ul></div>
   </div>
-</div></section>
-
-<section class="s" id="writing"><div class="in cols">
-  <h2>Writing</h2>
-  <ul class="reads">
-    <li><a href="https://www.aspistrategist.org.au/australian-research-needs-to-be-protected-like-critical-infrastructure/"><b>Australian research needs to be protected like critical infrastructure</b><span class="soft src">The Strategist, Australian Strategic Policy Institute</span><time datetime="2026-10-16">16 October 2026</time></a></li>
-    <li><a href="https://www.linkedin.com/pulse/unlocking-junior-engineering-talent-australian-force-jegarajasingham-alvic/"><b>Unlocking Junior Engineering Talent in the Australian Defence Force</b><span class="soft src">LinkedIn article</span><time datetime="2026-10-04">4 October 2026</time></a></li>
-  </ul>
 </div></section>
 
 <section class="s" id="contact"><div class="in cols">

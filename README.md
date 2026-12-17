@@ -13,4 +13,4 @@ Hosted as a Cloudflare Worker with static assets (`gobijegarajasingham-com`), on
 
 ## Editing
 
-Everything is plain HTML in `index.html`: the opening, then Community, Work, Background, Writing and Get in touch. Organisation logos are 128px WebP files in `assets/orgs/`. When something changes, update the "Last updated" date in the footer, `dateModified` in the structured data at the top of `index.html`, and `lastmod` in `sitemap.xml`.
+Everything is plain HTML in `index.html`: the opening, then Community, Work, Writing, Background and Get in touch. Organisation logos are 128px WebP files in `assets/orgs/`. When something changes, update the "Last updated" date in the footer, `dateModified` in the structured data at the top of `index.html`, and `lastmod` in `sitemap.xml`.

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-AU" data-theme="light">
+<html lang="en-AU">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,8 +7,7 @@
 <meta name="description" content="Gobi Jegarajasingham is a technology entrepreneur and veteran, co-founder and CEO of JEGASEC, Monash law student and SES volunteer from Dandenong North, Victoria.">
 <meta name="author" content="Gobi Jegarajasingham">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0A0B0D" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://gobijegarajasingham.com/">
 <link rel="alternate" hreflang="en-AU" href="https://gobijegarajasingham.com/">
 <link rel="alternate" hreflang="x-default" href="https://gobijegarajasingham.com/">
@@ -46,791 +45,230 @@
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Newsreader;font-style:normal;font-weight:400 500;font-display:swap;src:url(assets/fonts/newsreader.woff2) format('woff2')}
-@font-face{font-family:Newsreader;font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/newsreader-italic.woff2) format('woff2')}
 @font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/fonts/inter.woff2) format('woff2')}
-/* VOICE: warm first-person greeting, then a plain factual record a stranger can check
-   IDEA: a service record laid out as one continuous timeline you can search and open
-   PICTURE: the professional portrait, framed like a print; a timeline spine that fills as you read
-   COLOUR and TYPE: pure black (light mode on request), soft white, one steel-blue marker; Inter
-   LAYOUT: header with pill nav, split hero, about, filterable timeline, common questions, contact */
-:root{color-scheme:dark;
-  /* "Ink & Ivory" — Gobi Jegarajasingham colour scheme */
-  --ink-950:#0A0B0D; --ink-900:#111316; --ink-850:#171A1E; --ink-800:#1D2025; --ink-700:#2A2E34;
-  --ivory-50:#F3F0EA; --stone-300:#C3BFB7; --stone-400:#A29E96; --stone-600:#8A867E;
-  --harbour-300:#9CC0E0; --harbour-500:#4F86B8; --harbour-700:#1F5486;
-  --bg:var(--ink-950);--panel:var(--ink-900);--panel2:var(--ink-850);--chip:var(--ink-800);--ink:var(--ivory-50);--soft:var(--stone-300);--mute:var(--stone-400);--faint:var(--stone-600);--line:#212429;--edge:var(--ink-700);--accent:var(--harbour-300);--onaccent:#07131F;--glow:rgba(156,192,224,.10)}
-:root[data-theme=light]{color-scheme:light;--bg:#FFFFFF;--panel:#FAFAF8;--panel2:#F3F2EE;--chip:#EFEEEA;--ink:#111317;--soft:#3A3D43;--mute:#62656C;--faint:#6E7177;--line:#E8E6E1;--edge:#D6D3CC;--accent:var(--harbour-700);--onaccent:#FFFFFF;--glow:rgba(31,84,134,.06)}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:96px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-:root{--serif:"Newsreader",Georgia,"Times New Roman",serif}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+:root{--paper:#fff;--ink:#15191E;--soft:#48505A;--line:#DCE1E7;--harbour:#17466F;--deep:#123754;--mist:#C9DBEA;--serif:Newsreader,Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
+ul{list-style:none}
+img{display:block}
 a{color:inherit}
-a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
-.wrap{max-width:1140px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:2px}
+.in{max-width:1180px;margin:0 auto;padding-inline:clamp(20px,4vw,56px)}
+.link{color:var(--harbour);font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;display:inline-flex;align-items:center;min-height:44px}
+.link:hover{text-decoration-thickness:2px}
 
-.progress{position:fixed;inset:0 0 auto 0;height:2px;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:20}
+/* Header */
+.top{position:sticky;top:0;z-index:10;background:var(--paper)}
+.top .in{display:flex;align-items:center;justify-content:space-between;min-height:68px}
+.name{font:500 21px/1.2 var(--serif);text-decoration:none;display:flex;align-items:center;min-height:44px}
+.nav{display:flex;gap:30px}
+.nav a{display:flex;align-items:center;min-height:44px;font-size:15px;color:var(--soft);text-decoration:none}
+.nav a:hover,.nav a[aria-current]{color:var(--ink);text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:1px}
+.menu{display:none}
 
-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-block:36px 28px;border-bottom:1px solid var(--line)}
-.who{display:flex;align-items:center;gap:14px;text-decoration:none}
-.who img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:1px solid var(--edge);flex:none}
-.who strong{display:block;font-family:var(--serif);font-size:24px;font-weight:500;letter-spacing:-.01em;line-height:1.15}
-.who span{font-size:14px;color:var(--mute)}
-.pills{display:flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:999px}
-.pills a,.pills button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font:500 15px/1 Inter,system-ui,sans-serif;color:var(--mute);text-decoration:none;background:none;border:0;cursor:pointer;transition:background .2s,color .2s}
-.pills a:hover,.pills button:hover{color:var(--ink)}
-.pills .on,.pills [aria-pressed=true]{background:var(--chip);color:var(--ink)}
-.hright{display:flex;align-items:center;gap:8px}
-.iconbtn{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:999px;border:0;background:none;color:var(--ink);cursor:pointer}
-.iconbtn:hover{background:var(--chip)}
-.sun{display:none}
-:root[data-theme=light] .sun{display:block}:root[data-theme=light] .moon{display:none}
+/* Opening: the portrait stands on the community band */
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(24px,5vw,72px);align-items:end}
+.hero .words{align-self:center;padding:56px 0 72px}
+h1{font:400 clamp(46px,6.1vw,76px)/1 var(--serif);letter-spacing:-.025em}
+.lede{margin-top:26px;font:400 clamp(23px,2.3vw,28px)/1.35 var(--serif);max-width:25em}
+.sub{margin-top:18px;color:var(--soft);max-width:34em}
+.acts{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--harbour);color:#fff;font:500 16px/1 Inter,system-ui,sans-serif;text-decoration:none;border:0;border-radius:4px;cursor:pointer}
+.btn:hover{background:var(--deep)}
+.hero img{width:100%;height:auto;aspect-ratio:4/4.75;object-fit:cover;object-position:50% 100%}
 
-.hero{padding:clamp(48px,8vw,104px) 0 clamp(48px,7vw,88px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
-h1{margin:0;font-family:var(--serif);font-size:clamp(36px,4.6vw,56px);font-weight:400;line-height:1.12;letter-spacing:-.015em;text-wrap:balance}
-h1 .hi{display:block;font-family:Inter,system-ui,sans-serif;font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:18px}
-.rot{display:inline-block;color:var(--accent);font-style:italic;filter:blur(0);transition:opacity .35s,transform .35s}
-.rot.out{opacity:0;transform:translateY(8px);filter:blur(6px)}
-.loc{display:flex;align-items:center;gap:10px;margin:28px 0 0;font-size:18px;color:var(--soft)}
-.hello{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:36px}
-.hello h2{margin:0 8px 0 0;font-size:14px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--mute)}
-.ico{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;border:1px solid var(--edge);border-radius:10px;color:var(--ink);text-decoration:none;background:none;cursor:pointer;transition:border-color .2s,background .2s,transform .2s}
-.ico:hover{border-color:var(--faint);background:var(--panel)}
-.ico svg{transition:transform .18s cubic-bezier(.16,1,.3,1)}
-.ico:hover svg{transform:translateY(-2px)}
-.ico .tip{position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;padding:4px 8px;border-radius:6px;background:var(--ink);color:var(--bg);opacity:0;pointer-events:none;transition:opacity .15s}
-.ico:hover .tip,.ico:focus-visible .tip{opacity:1}
-.photo{aspect-ratio:4/5;max-width:480px;justify-self:end;width:100%;border-radius:20px;overflow:hidden;background:var(--panel2);border:1px solid var(--line);position:relative}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.photo:hover img{transform:scale(1.025)}
-.photo figcaption{position:absolute;left:14px;bottom:14px;padding:6px 12px;border-radius:999px;background:rgba(10,11,13,.72);color:#F3F0EA;font-size:13px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-:root[data-theme=light] .photo{background:#fff;border:0;border-radius:0;overflow:visible}
-:root[data-theme=light] .photo:hover img{transform:none}
-:root[data-theme=light] .photo figcaption{display:none}
+/* Sections */
+h2{font:400 clamp(34px,3.6vw,46px)/1.08 var(--serif);letter-spacing:-.018em}
+h3{font:500 23px/1.3 var(--serif)}
+section.s{padding:clamp(56px,7.5vw,100px) 0}
+section.s + section.s{border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px clamp(32px,5vw,72px)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,4vw,56px)}
+.soft{color:var(--soft)}
+.big{font:400 clamp(22px,2.1vw,26px)/1.45 var(--serif);max-width:31em}
 
-.photo svg{position:absolute;inset:0;width:100%;height:100%}
+.band{background:var(--deep);color:#fff}
+.band .soft{color:var(--mist)}
+.band .link{color:#fff}
+.band h3{font-size:clamp(26px,2.6vw,32px);line-height:1.22;font-weight:400}
+.band h2,.hero h1{text-wrap:balance}
+.case p{margin-top:16px;max-width:38em}
+.case .link{margin-top:10px}
+.give{margin-top:48px;padding-top:36px;border-top:1px solid rgba(255,255,255,.22)}
+.give .pair{align-items:start}
+.org{display:flex;align-items:center;gap:14px}
+.org img{width:44px;height:44px;border-radius:4px;background:#fff;flex:none}
+.org b{font-weight:500;display:block;line-height:1.35}
+.org span span{font-size:15px;line-height:1.4}
+.give h4,.bg h3{margin:0 0 18px}
+.give h4{font:500 17px/1.4 Inter,system-ui,sans-serif}
+.give ul{display:grid;gap:14px}
 
-.stats{border-top:1px solid var(--line);padding:clamp(32px,5vw,56px) 0}
-.statgrid{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.statgrid div{padding-left:18px;border-left:1px solid var(--edge)}
-.statgrid dt{font-family:var(--serif);font-size:clamp(44px,5vw,64px);line-height:1;color:var(--ink)}
-.statgrid dd{margin:10px 0 0;font-size:14px;line-height:1.45;color:var(--mute);max-width:24ch}
-.viewsw{border:1px solid var(--line)}
-@media(max-width:600px){.statgrid{grid-template-columns:minmax(0,1fr);gap:18px}}
-.bio{border-block:1px solid var(--line);padding:clamp(40px,6vw,72px) 0}
-.split{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(24px,5vw,72px)}
-.sec{margin:0;font-family:var(--serif);font-size:clamp(34px,4vw,48px);font-weight:400;letter-spacing:-.015em;line-height:1.05}
-.sec em{font-style:italic;color:var(--accent)}
-.bio p:first-child{font-family:var(--serif);font-size:24px;line-height:1.45;color:var(--ink)}
-.bio p{margin:0 0 16px;font-size:17px;color:var(--soft);max-width:68ch}
-.tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:8px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1px solid var(--edge);border-radius:999px;background:none;color:var(--ink);font:500 14px/1 Inter,system-ui,sans-serif;cursor:pointer;text-decoration:none}
-.btn:hover{border-color:var(--faint)}
+.offer{margin-top:40px}
+.offer p{margin-top:8px;color:var(--soft)}
+.work .link{margin-top:28px}
 
-.tl{padding:clamp(48px,7vw,88px) 0}
-.tl .head{text-align:center;margin-bottom:28px}
-.controls{display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:44px}
-.controls .pills{border:1px solid var(--line);justify-content:center}
-.search{position:relative;width:min(420px,100%)}
-.search input{width:100%;min-height:46px;padding:0 44px 0 42px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:16px Inter,system-ui,sans-serif}
-.search input::placeholder{color:var(--faint)}
-.search svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--mute)}
-.search button{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:999px;border:0;background:none;color:var(--mute);cursor:pointer;font-size:18px}
-.search button[hidden]{display:none}
-.count{font-size:13px;color:var(--mute);margin:0}
-.tl .body{display:grid;grid-template-columns:160px minmax(0,1fr);gap:clamp(20px,3vw,40px)}
-.rail{position:sticky;top:104px;align-self:start;display:flex;flex-direction:column;gap:6px}
-.rail a{display:block;padding:12px 16px;border-radius:12px;font-size:16px;font-weight:600;color:var(--faint);text-decoration:none;text-align:center;transition:all .2s}
-.rail a:hover{color:var(--soft)}
-.rail a.on{background:var(--panel2);color:var(--ink);font-size:20px}
-.spine{position:relative;padding-left:40px}
-.spine::before,.spine::after{content:"";position:absolute;left:0;top:0;width:1px;height:100%;background:var(--edge)}
-.spine::after{background:var(--accent);height:calc(var(--p,0)*100%)}
-.group + .group{margin-top:44px}
-.glabel{margin:0 0 14px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
-.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:18px;margin-bottom:20px;transition:border-color .2s}
-.card::before{content:"";position:absolute;left:-51px;top:32px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--edge);z-index:1;transition:background .3s,border-color .3s}
-.card.now::before,.card.in.lit::before{background:var(--accent);border-color:var(--accent)}
-.card:hover{border-color:var(--edge)}
-.card .spot{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(360px circle at var(--x,50%) var(--y,50%),var(--glow),transparent 60%);opacity:0;transition:opacity .25s}
-.card:hover .spot{opacity:1}
-.chead{display:flex;gap:16px;align-items:flex-start;width:100%;padding:24px 26px;background:none;border:0;color:inherit;font:inherit;text-align:left;border-radius:18px}
-button.chead{cursor:pointer}
-.mark{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:var(--chip);font-size:15px;font-weight:600;color:var(--soft);overflow:hidden}
-.mark img{width:34px;height:34px}
-.mark.logo{background:#0A0B0D;border:1px solid var(--edge)}
-.mark.org{background:#fff;border:1px solid var(--edge);padding:0}
-.mark.org img{width:100%;height:100%;object-fit:cover;display:block}
-.chead .t{flex:1}
-.card .h3{display:block;margin:0;font-family:var(--serif);font-size:23px;font-weight:500;letter-spacing:-.005em;line-height:1.25}
-.meta{margin:4px 0 0;font-size:15px;color:var(--mute)}
-.right{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
-.badge{padding:5px 10px;border-radius:6px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--edge);color:var(--soft)}
-.badge.work{background:var(--accent);border-color:var(--accent);color:var(--onaccent)}
-.chev{width:28px;height:28px;display:grid;place-items:center;border-radius:999px;color:var(--mute);transition:transform .25s}
-.card.open .chev{transform:rotate(180deg)}
-.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
-.card.open .more{grid-template-rows:1fr}
-.more>div{overflow:hidden}
-.more .inner{margin:0 26px 24px;padding-top:16px;border-top:1px solid var(--line);font-size:16px;color:var(--soft)}
-.more p{margin:0 0 10px}
-.more ul{margin:0 0 10px;padding-left:20px}
-.more li{margin:4px 0}
-.fine{font-size:13px;color:var(--mute)}
-mark{background:rgba(127,178,217,.28);color:inherit;border-radius:3px;padding:0 2px}
-.empty{color:var(--mute);font-size:15px;padding:24px 0}
+.rows li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.rows li:last-child{border-bottom:1px solid var(--line)}
+.rows .yr{color:var(--soft);font-size:15px;line-height:1.8;font-variant-numeric:tabular-nums}
+.rows b{display:block;font-weight:500}
+.rows .soft{font-size:15px}
+.bg>div + div{margin-top:52px}
+.mem{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,4vw,56px)}
+.mem li{padding:14px 0;border-top:1px solid var(--line)}
+.mem b{display:block;font-weight:500;line-height:1.4}
+.mem .soft{font-size:15px}
+.hasimg{grid-template-columns:104px minmax(0,1fr) 44px!important;align-items:center}
+.hasimg img{width:44px;height:44px;border-radius:4px}
 
-.pub{border-bottom:1px solid var(--line);padding:clamp(48px,7vw,80px) 0}
-.publist{display:grid;gap:16px}
-.art{display:flex;flex-direction:column;gap:10px;padding:24px 26px;border:1px solid var(--line);border-radius:18px;background:var(--panel);text-decoration:none;transition:border-color .2s,transform .2s}
-.art:hover{border-color:var(--accent)}
-.art .arttitle{transition:color .2s}
-.art:hover .arttitle{color:var(--accent)}
-.artmeta .arr{display:inline-block;transition:transform .2s cubic-bezier(.16,1,.3,1)}
-.art:hover .artmeta .arr{transform:translate(3px,-3px)}
-.artsrc{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--mute)}
-.artsrc img,.inmark{width:40px;height:40px;border-radius:10px;border:1px solid var(--edge);flex:none}
-.inmark{display:grid;place-items:center;background:#0A66C2;color:#fff;font:700 18px/1 Inter,system-ui,sans-serif;border-color:#0A66C2}
-.arttitle{font-family:var(--serif);font-size:clamp(22px,2.4vw,28px);line-height:1.2;color:var(--ink)}
-.artmeta{font-size:14px;color:var(--accent);font-weight:500}
-.artnote{margin:4px 0 0;font-size:14px;color:var(--mute)}
-.artnote a{color:var(--soft)}
-@media (prefers-reduced-motion:reduce){.art{transition:none}}
-.newshead{margin:28px 0 0;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
-.newsmark{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;border:1px solid var(--edge);background:var(--chip);color:var(--soft);flex:none}
-.artdesc{font-size:15px;line-height:1.6;color:var(--soft);max-width:68ch}
-.faq{border-top:1px solid var(--line);padding:clamp(48px,7vw,80px) 0}
-.faq details{border-bottom:1px solid var(--line)}
-.faq details:first-child{border-top:1px solid var(--line)}
-.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:18px 0;font-family:var(--serif);font-size:22px;font-weight:400;cursor:pointer}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary .plus{flex:none;width:28px;height:28px;position:relative}
-.faq summary .plus::before,.faq summary .plus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.5px;background:var(--mute);transform:translate(-50%,-50%);transition:transform .25s}
-.faq summary .plus::after{transform:translate(-50%,-50%) rotate(90deg)}
-.faq details[open] .plus::after{transform:translate(-50%,-50%) rotate(0)}
-.faq .ans{padding:0 0 20px;font-size:16px;color:var(--soft);max-width:68ch}
-.faq .ans p{margin:0 0 10px}
+.reads a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 32px;align-items:baseline;padding:24px 0;border-top:1px solid var(--line);text-decoration:none}
+.reads li:last-child a{border-bottom:1px solid var(--line)}
+.reads b{font:400 clamp(23px,2.2vw,28px)/1.25 var(--serif)}
+.reads a:hover b{color:var(--harbour);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.reads .soft{font-size:15px}
+.reads .src{grid-column:1}
+.reads time{grid-column:2;grid-row:1;font-size:15px;color:var(--soft);white-space:nowrap}
 
-.contact{border-top:1px solid var(--line);padding:clamp(48px,7vw,80px) 0}
-.clist{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.citem{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:12px}
-.citem span{font-size:13px;color:var(--mute)}
-.citem .wm{height:22px;width:auto;align-self:flex-start}
-.citem a{text-decoration:none;font-weight:500;word-break:break-all}
-.citem a:hover{color:var(--accent)}
-.citem .btn{align-self:flex-start;min-height:38px;padding:0 14px;font-size:13px}
-.citem.jcard{background:#050607;border-color:#050607;color:#F3F4F5}
-.citem.jcard>span{color:#9CA1A8}
-.citem.jcard>a[href^="mailto"]{color:#fff}
-.citem.jcard>a[href^="mailto"]:hover{color:#5EE08A}
-.citem.jcard .btn{color:#fff;border-color:#2A2F35}
-.citem.jcard .btn:hover{border-color:#5EE08A}
-@font-face{font-family:'Chakra Petch';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/chakra-petch-latin-400-normal.woff2) format('woff2')}
-.jlogo{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
-.jlogo>span{display:flex;flex-direction:column;justify-content:center;gap:3px}
-.jlogo b{display:block;font:400 18px/1.1 'Chakra Petch','Share Tech Mono',monospace;letter-spacing:.1em;color:#F5F5F7}
-.jlogo b em{font-style:normal;color:#5EE08A}
-.jlogo small{display:block;font:400 11px/1 'Chakra Petch','Share Tech Mono',monospace;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:#5EE08A;text-shadow:0 0 8px rgba(94,224,138,.1)}
-.note{margin:24px 0 0;font-size:15px;color:var(--mute)}
+.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(32px,4vw,56px)}
+.ways dt{font-size:15px;color:var(--soft)}
+.ways dd .link{font:400 22px/1.3 var(--serif);overflow-wrap:anywhere}
+.fix{margin-top:28px;font-size:15px}
+footer{border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+footer .in{padding-block:28px 40px}
 
-
-.totop{border:0;background:none;color:var(--mute);font:13px Inter,system-ui,sans-serif;cursor:pointer;min-height:44px;padding:0 4px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:28px 44px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
-
-.totop:hover{color:var(--ink)}
-
-.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);padding:12px 18px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:14px;font-weight:500;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:30}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-
-@media (prefers-reduced-motion:reduce){.card{transition:none}.rot,.photo img,.more,.toast,.ico{transition:none}}
-@media(max-width:860px){.hero .wrap,.split{grid-template-columns:minmax(0,1fr)}.photo{justify-self:start;max-width:420px}.tl .body{grid-template-columns:minmax(0,1fr)}.rail{display:none}}
-@media(max-width:600px){header .wrap{padding-block:24px 18px}.spine{padding-left:28px}.chead{padding:20px;flex-wrap:wrap}.right{flex-direction:row;order:-1;width:100%;justify-content:space-between}.more .inner{margin:0 20px 20px}.card::before{left:-39px;width:16px;height:16px}.card .h3{font-size:19px}}
-
-/* ---- Motion (Impeccable): one authored opening, then motion only for feedback and continuity ---- */
-.pills{position:relative;isolation:isolate}
-.pills .thumb{position:absolute;top:0;left:0;height:0;border-radius:999px;background:var(--chip);z-index:-1;pointer-events:none;opacity:0;transition:transform .34s cubic-bezier(.16,1,.3,1),width .34s cubic-bezier(.16,1,.3,1),height .34s cubic-bezier(.16,1,.3,1),opacity .2s}
-.pills.has-thumb .on,.pills.has-thumb [aria-pressed=true]{background:transparent}
-.pills .thumb.ready{opacity:1}
-@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
-@keyframes develop{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
-@keyframes settle{from{opacity:0}to{opacity:1}}
-.hero h1 .hi{animation:settle .3s ease-out both}
-.hero h1{animation:write .8s cubic-bezier(.16,1,.3,1) .12s both}
-.hero .photo img{animation:develop .9s cubic-bezier(.16,1,.3,1) .2s both}
-.hero .loc,.hero .hello{animation:settle .4s ease-out .75s both}
-.btn.done{border-color:var(--accent);color:var(--accent)}
-::view-transition-group(*){animation-duration:.34s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
-::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}
-@media (prefers-reduced-motion:reduce){
-  .hero h1,.hero .photo img{animation:settle .25s ease-out both}
-  .hero .loc,.hero .hello,.hero h1 .hi{animation:settle .25s ease-out both}
-  .pills .thumb{transition:opacity .2s}
-  .ico svg,.art .arttitle,.artmeta .arr{transition:none}
-  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none}
+@media(max-width:900px){
+  .cols{grid-template-columns:minmax(0,1fr)}
+  .hero .in{grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:24px}
 }
-
-/* ---- More motion: arrival, emphasis and orientation ---- */
-header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px) saturate(140%);-webkit-backdrop-filter:blur(12px) saturate(140%);transition:box-shadow .3s}
-header .wrap{transition:padding .35s cubic-bezier(.16,1,.3,1)}
-header .who strong{transition:font-size .35s cubic-bezier(.16,1,.3,1)}
-header.compact{box-shadow:0 1px 0 var(--line),0 10px 30px -18px rgba(0,0,0,.35)}
-header.compact .wrap{padding-block:12px;border-bottom-color:transparent}
-header.compact .who strong{font-size:20px}
-.rot{transition:opacity .35s,transform .35s,filter .35s}
-.sec em{background:linear-gradient(currentColor,currentColor) 0 96%/0% 2px no-repeat;transition:background-size .9s cubic-bezier(.16,1,.3,1) .15s}
-.sec.drawn em{background-size:100% 2px}
-@keyframes pop{0%{transform:scale(.4)}60%{transform:scale(1.18)}100%{transform:scale(1)}}
-.card.lit::before{animation:pop .55s cubic-bezier(.16,1,.3,1)}
-@keyframes drop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
-.faq details[open] .ans{animation:drop .32s cubic-bezier(.16,1,.3,1)}
-.faq summary{transition:color .2s}.faq summary:hover{color:var(--accent)}
-.more .inner>*{transition:opacity .3s .08s,transform .3s .08s cubic-bezier(.16,1,.3,1)}
-.card:not(.open) .more .inner>*{opacity:0;transform:translateY(-4px)}
-.citem{transition:border-color .2s}.citem:hover{border-color:var(--edge)}
-.totop .up{display:inline-block;transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.totop:hover .up{transform:translateY(-3px)}
-.statgrid div{position:relative}
-.statgrid div::before{content:"";position:absolute;left:-1px;top:0;width:1px;height:100%;background:var(--accent);transform:scaleY(0);transform-origin:top;transition:transform .9s cubic-bezier(.16,1,.3,1)}
-.statgrid.seen div::before{transform:scaleY(1)}
-.statgrid.seen div:nth-child(2)::before{transition-delay:.08s}.statgrid.seen div:nth-child(3)::before{transition-delay:.16s}
-@media (prefers-reduced-motion:no-preference){
-  @supports (animation-timeline: view()){
-    @keyframes arrive{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-    .sec,.bio p,.art,.card,.faq details,.citem,.statgrid>div,.artnote{animation:arrive linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
-    @keyframes drift{to{transform:translateY(36px)}}
-    .hero .photo{animation:drift linear both;animation-timeline:scroll(root);animation-range:0 640px}
-  }
+@media(max-width:700px){
+  html{scroll-padding-top:72px}
+  .top{border-bottom:1px solid var(--line)}
+  .top .in{min-height:60px}
+  .js .menu{display:inline-flex;align-items:center;min-height:44px;padding:0 0 0 16px;border:0;background:none;color:var(--ink);font:500 16px/1 Inter,system-ui,sans-serif;cursor:pointer}
+  .nav{gap:0 18px;flex-wrap:wrap}
+  .js .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--paper);padding:4px 20px 12px;border-bottom:1px solid var(--line)}
+  .js .nav.open{display:flex}
+  .js .nav a{min-height:50px;font-size:18px;color:var(--ink)}
+  .js .nav a + a{border-top:1px solid var(--line)}
+  html:not(.js) .top .in{flex-wrap:wrap}
+  .hero .in{grid-template-columns:minmax(0,1fr);gap:0}
+  .hero .words{padding:36px 0 28px}
+  h1{font-size:clamp(40px,12.2vw,56px)}
+  .lede{margin-top:20px}
+  .hero img{max-width:300px;margin-inline:auto}
+  .pair,.ways,.mem{grid-template-columns:minmax(0,1fr);gap:32px}
+  .ways{gap:18px}
+  .mem{gap:0}
+  .give{margin-top:36px;padding-top:30px}
+  .rows li{grid-template-columns:minmax(0,1fr);gap:0}
+  .hasimg{grid-template-columns:minmax(0,1fr) 44px!important}
+  .hasimg .yr{grid-column:1}.hasimg>div{grid-column:1}.hasimg img{grid-column:2;grid-row:1/3}
+  .reads a{grid-template-columns:minmax(0,1fr)}
+  .reads time{grid-column:1;grid-row:auto}
 }
-@media (prefers-reduced-motion:reduce){
-  header,header .wrap,header .who strong,.rot,.sec em,.more .inner>*,.statgrid div::before,.totop .up{transition:none}
-  .card.lit::before,.faq details[open] .ans{animation:none}
-  .rot.out{transform:none;filter:none}
-}
-.nsrec{list-style:none;margin:0;padding:0;display:grid;gap:12px;line-height:1.5}
-
-/* ---- Tablet and phone ---- */
-.menubtn{display:none}
-.menubtn .m-close,.menubtn[aria-expanded=true] .m-open{display:none}
-.menubtn[aria-expanded=true] .m-close{display:inline}
-@media(hover:none){.ico:hover .tip{opacity:0}.ico:hover svg{transform:none}}
-/* Below this width the name, links and buttons no longer fit on one line: links get their own row */
-@media(max-width:1100px){
-  html{scroll-padding-top:148px}
-  header .wrap,header.compact .wrap{padding-block:12px 8px;gap:4px 16px}
-  header .who strong,header.compact .who strong{font-size:21px}
-  #mainnav{order:3;width:100%;margin-left:-18px}
-}
-/* Phones, upright or sideways: links fold into a menu (they stay visible if scripts are off) */
-@media(max-width:700px),(max-width:1100px) and (max-height:500px){
-  html{scroll-padding-top:88px}
-  header .wrap,header.compact .wrap{flex-wrap:nowrap;padding-block:10px;gap:8px}
-  html:not(.js) header .wrap{flex-wrap:wrap}
-  .js .menubtn{display:inline-grid}
-  .who{flex:1}
-  .who .cur{display:none}
-  .who span{font-size:13px}
-  .hright{gap:0;margin-right:-10px}
-  .js #mainnav{display:none;position:absolute;top:100%;left:0;right:0;width:auto;margin:0;flex-direction:column;flex-wrap:nowrap;gap:2px;padding:8px max(4vw,20px) 16px;border-radius:0;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 24px 32px -24px rgba(0,0,0,.35);max-height:calc(100vh - 66px);max-height:calc(100dvh - 66px);overflow-y:auto}
-  .js #mainnav.open{display:flex}
-  .js #mainnav a{flex:none;min-height:48px;padding:0 14px;margin:0 -14px;border-radius:12px;font-size:17px;color:var(--ink)}
-  .js #mainnav a.on{background:var(--chip)}
-  .js #mainnav .thumb{display:none}
-}
-@media(max-width:400px){#share{display:none}.who strong,header .who strong,header.compact .who strong{font-size:19px}}
-@media(max-width:860px),(pointer:coarse){
-  .who{min-height:44px}
-  .hero .photo{animation:none}
-  .citem .btn,.citem>a{min-height:44px}
-  .citem{gap:8px}
-  .citem>a:not(.btn){display:flex;align-items:center}
-  .artnote a{display:inline-block;padding:11px 0}
-  .jlogo small{font-size:12px}
-}
-@media(max-width:600px){
-  .hero{padding:32px 0 40px}
-  h1{font-size:clamp(32px,9.6vw,42px);text-wrap:wrap}
-  h1 .hi{margin-bottom:12px}
-  h1 .rot{display:block} /* own line, so the changing word never reflows the heading */
-  .loc{margin-top:20px;font-size:17px}
-  .hello{margin-top:24px;gap:10px}
-  .hello h2{flex-basis:100%}
-  .photo{margin-inline:auto!important;max-width:340px}
-  .statgrid div{display:flex;align-items:center;gap:16px}
-  .statgrid dt{flex:none;min-width:32px;font-size:44px}
-  .statgrid dd{margin:0;max-width:none;font-size:15px}
-  .bio p:first-child{font-size:21px}
-  .art{padding:20px}
-  .controls{margin-bottom:32px}
-  #filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;border-radius:26px}
-  #filters button{justify-content:center;padding:0 4px}
-  .spine{padding-left:24px}
-  .card{margin-bottom:12px}
-  .card::before{left:-33px;top:28px}
-  .chead{flex-wrap:nowrap;gap:14px;padding:16px}
-  .mark{width:44px;height:44px}
-  .right{order:0;width:auto;align-self:center}
-  .right .badge{display:none} /* the chapter label and filters already say this */
-  .more .inner{margin:0 16px 16px}
-  .group + .group{margin-top:32px}
-  .faq summary{font-size:20px}
-  /* Contact: address on the left, its button on the right */
-  .citem{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 12px;padding:14px 16px}
-  .citem>span,.citem>.jlogo{grid-column:1/-1}
-  .citem>.jlogo{margin-bottom:8px}
-  .citem>a:not(.btn){font-size:15px;word-break:normal;overflow-wrap:anywhere}
-  .citem .btn{align-self:center}
-  .clist{gap:12px}
-  .tl,.pub,.faq,.contact{padding:40px 0}
-  /* Show the opening straight away instead of revealing it */
-  .hero h1,.hero h1 .hi,.hero .photo img,.hero .loc,.hero .hello{animation:none}
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.top,.acts{display:none}.band{background:none;color:inherit}.band .soft,.band .link{color:inherit}}
 </style>
 </head>
 <body>
-<div class="progress" id="progress" aria-hidden="true"></div>
-
-<header>
-  <div class="wrap">
-    <a class="who" href="#top"><span><strong>Gobi Jegarajasingham</strong><span><span class="cur">Currently: </span>Co-founder &amp; CEO, JEGASEC</span></span></a>
-    <nav class="pills" aria-label="Primary" id="mainnav">
-      <a class="on" href="#top">Home</a>
-      <a href="#about">About</a>
-      <a href="#writing">Writing</a>
-      <a href="#timeline">Timeline</a>
-      <a href="#questions">Questions</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="hright">
-      <button type="button" class="iconbtn" id="share" aria-label="Copy link to this page">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg>
-      </button>
-      <button type="button" class="iconbtn" id="theme" aria-label="Switch light or dark mode">
-        <svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-        <svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-      </button>
-      <button type="button" class="iconbtn menubtn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="mainnav">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="m-open" d="M4 7h16M4 12h16M4 17h16"/><path class="m-close" d="M6 6l12 12M18 6 6 18"/></svg>
-      </button>
-    </div>
-  </div>
-</header>
+<header class="top"><div class="in">
+  <a class="name" href="#top">Gobi Jegarajasingham</a>
+  <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Primary">
+    <a href="#community">Community</a><a href="#work">Work</a><a href="#background">Background</a><a href="#writing">Writing</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
 
 <main id="top">
-  <section class="hero">
-    <div class="wrap">
-      <div>
-        <h1><span class="hi">Hi, I'm Gobi</span>I work where <span class="rot" id="rot">security</span> meets the community — and I'm proud to call Dandenong home.</h1>
-        <p class="loc">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--accent)" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
-          Based in Dandenong North, Victoria
-        </p>
-        <div class="hello">
-          <h2>Say hello</h2>
-          <button type="button" class="ico" data-copy="gobi@jegasec.com" aria-label="Copy email address">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-            <span class="tip">Copy email</span>
-          </button>
-          <a class="ico" href="https://www.linkedin.com/in/gobi-jegarajasingham/" aria-label="LinkedIn">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
-            <span class="tip">LinkedIn</span>
-          </a>
-          <a class="ico" href="https://github.com/gobijega" aria-label="GitHub">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
-            <span class="tip">GitHub</span>
-          </a>
-          <a class="ico" href="https://jegasec.com/" aria-label="JEGASEC website">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
-            <span class="tip">JEGASEC</span>
-          </a>
-        </div>
-      </div>
+<div class="hero"><div class="in">
+  <div class="words">
+    <h1>Gobi Jegarajasingham</h1>
+    <p class="lede">I grew up in Melbourne’s south-east and live in Dandenong North, where I run a company, study law and volunteer.</p>
+    <p class="sub">I am a technology entrepreneur and a veteran. I lead JEGASEC, I am a Juris Doctor candidate at Monash University, and I serve as an operational member of the Victoria State Emergency Service.</p>
+    <div class="acts"><a class="btn" href="mailto:gobi@jegasec.com">Email me</a><a class="link" href="https://www.linkedin.com/in/gobi-jegarajasingham/">Connect on LinkedIn</a></div>
+  </div>
+  <img src="assets/gobi-portrait.jpg" srcset="assets/gobi-portrait-480.webp 480w, assets/gobi-portrait-720.webp 720w, assets/gobi-portrait-900.webp 900w" sizes="(max-width:900px) 300px, 400px" alt="Portrait of Gobi Jegarajasingham in a dark suit and white shirt" width="900" height="1125" fetchpriority="high">
+</div></div>
 
-      <figure class="photo" style="margin:0">
-        <img src="assets/gobi-portrait.jpg" srcset="assets/gobi-portrait-480.webp 480w, assets/gobi-portrait-720.webp 720w, assets/gobi-portrait-900.webp 900w" sizes="(max-width:600px) min(340px, calc(100vw - 40px)), 480px" alt="Portrait of Gobi Jegarajasingham in a dark suit and white shirt" width="900" height="1125" fetchpriority="high">
-        <figcaption>Gobi Jegarajasingham</figcaption>
-      </figure>
+<section class="s band" id="community"><div class="in cols">
+  <h2>Community</h2>
+  <div>
+    <div class="case">
+      <h3>Helping a Dandenong Market trader at VCAT</h3>
+      <p class="soft">In 2026 I acted as the authorised lay representative for a long-term Dandenong Market Bazaar trader at the Victorian Civil and Administrative Tribunal. He was seeking an injunction, compensation and reinstatement over the Bazaar redevelopment.</p>
+      <a class="link" href="https://endeavourhillshallamdoveton.starcommunity.com.au/news/2026-07-13/bazaar-trader-takes-market-to-vcat/">Read the Star Journal report, 13 July 2026</a>
     </div>
-  </section>
+    <div class="give"><div class="pair">
+      <div><h4>I currently serve with</h4><ul><li class="org"><img src="assets/orgs/ses.webp" alt="" width="44" height="44" loading="lazy"><span><b>Victoria State Emergency Service</b><span class=soft>Operational member</span></span></li></ul></div>
+      <div><h4>I have volunteered with</h4><ul><li class="org"><img src="assets/orgs/legacy.webp" alt="" width="44" height="44" loading="lazy"><span><b>Legacy Australia</b></span></li><li class="org"><img src="assets/orgs/cancer-council.webp" alt="" width="44" height="44" loading="lazy"><span><b>Cancer Council</b></span></li><li class="org"><img src="assets/orgs/salvation-army.webp" alt="" width="44" height="44" loading="lazy"><span><b>The Salvation Army</b></span></li><li class="org"><img src="assets/orgs/pingpongathon.webp" alt="" width="44" height="44" loading="lazy"><span><b>Ping-Pong-a-thon Australia</b></span></li></ul></div>
+    </div></div>
+  </div>
+</div></section>
 
-  <section class="stats" aria-label="At a glance">
-    <div class="wrap">
-      <dl class="statgrid">
-        <div><dt><span class="num" data-to="1">1</span></dt><dd>Article published in ASPI's The Strategist</dd></div>
-        <div><dt><span class="num" data-to="5">5</span></dt><dd>Community organisations, including the Victoria SES</dd></div>
-        <div><dt><span class="num" data-to="1">1</span></dt><dd>Australian company co-founded, JEGASEC Pty Ltd</dd></div>
-      </dl>
+<section class="s work" id="work"><div class="in cols">
+  <h2>Work</h2>
+  <div>
+    <p class="big">In 2026 I co-founded JEGASEC, an Australian cybersecurity and compliance company. I lead it as CEO.</p>
+    <div class="pair offer">
+      <div><h3>FleetShield</h3><p>Our product turns fleet tracker data into evidence for insurers and auditors.</p></div>
+      <div><h3>Advisory</h3><p>We give small and medium businesses cyber governance, risk and compliance advice.</p></div>
     </div>
-  </section>
+    <a class="link" href="https://jegasec.com/">Visit jegasec.com</a>
+  </div>
+</div></section>
 
-  <section class="bio" id="about">
-    <div class="wrap split">
-      <h2 class="sec">About <em>Gobi</em></h2>
-      <div>
-        <div id="bioShort">
-          <p>Gobi Jegarajasingham is an Australian technology entrepreneur, cybersecurity specialist and veteran who lives in Dandenong North. He is a Juris Doctor candidate at Monash University.</p>
-          <p>He served five years in the Australian Army and the Royal Australian Air Force, including as an RAAF Electronics Engineering Officer. He is co-founder and CEO of JEGASEC Pty Ltd, an Australian cybersecurity and compliance company, and is an operational member of the Victoria State Emergency Service.</p>
-        </div>
-        <div id="bioLong" hidden>
-          <p>Gobi Jegarajasingham is an Australian technology entrepreneur, cybersecurity specialist and veteran who lives in Dandenong North. He is a Juris Doctor candidate at Monash University.</p>
-          <p>He served five years in the Australian Defence Force, from 2021 to 2026: as an Australian Army trainee officer at the Australian Defence Force Academy, then in the Royal Australian Air Force. As an RAAF Electronics Engineering Officer, his work included electronic warfare data management. He holds a Bachelor of Computing and Cybersecurity from UNSW Canberra at the Australian Defence Force Academy.</p>
-          <p>He is co-founder and CEO of JEGASEC Pty Ltd, an Australian cybersecurity and compliance company. Its product, FleetShield, turns fleet tracker data into evidence for insurers and auditors. He has written on strategy and security for the Australian Strategic Policy Institute.</p>
-          <p>Outside work he is an operational member of the Victoria State Emergency Service and has volunteered with Legacy Australia, Cancer Council, The Salvation Army and Ping-Pong-a-thon Australia. He is a community member of the Greater Dandenong Chamber of Commerce, a student member of the Law Institute of Victoria, the Asian Australian Lawyers Association and the Australian Tamil Chamber of Commerce, a member of IEEE, and an Associate of the Australian Computer Society.</p>
-        </div>
-        <div class="tools">
-          <div class="pills" role="group" aria-label="Biography length" style="border:1px solid var(--line)">
-            <button type="button" id="bShort" aria-pressed="true">Short</button>
-            <button type="button" id="bLong" aria-pressed="false">Full</button>
-          </div>
-          <button type="button" class="btn" id="copyBio">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
-            Copy biography
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="s" id="background"><div class="in cols">
+  <h2>Background</h2>
+  <div class="bg">
+    <div><h3>Military service</h3>
+      <p class="soft" style="margin:-8px 0 22px;max-width:38em">I served five years in the Australian Army and the Royal Australian Air Force.</p>
+      <ul class="rows"><li><span class="yr">2024 to 2026</span><div><b>Electronics Engineering Officer</b><span class="soft">Royal Australian Air Force</span></div></li><li><span class="yr">2025</span><div><b>Chief Data Manager, Electronic Warfare</b><span class="soft">Royal Australian Air Force</span></div></li><li><span class="yr">2021 to 2023</span><div><b>Trainee Officer</b><span class="soft">Australian Army, at the Australian Defence Force Academy</span></div></li></ul></div>
+    <div><h3>Education</h3>
+      <ul class="rows"><li class=hasimg><span class="yr">2026 to now</span><div><b>Juris Doctor candidate</b><span class="soft">Monash University</span></div><img src=assets/orgs/monash.webp alt="" width=44 height=44 loading=lazy></li><li class=hasimg><span class="yr">2021 to 2023</span><div><b>Bachelor of Computing and Cybersecurity</b><span class="soft">UNSW Canberra at the Australian Defence Force Academy</span></div><img src=assets/orgs/unsw.webp alt="" width=44 height=44 loading=lazy></li></ul></div>
+    <div><h3>Memberships</h3>
+      <ul class="mem"><li><b>Greater Dandenong Chamber of Commerce</b><span class="soft">Community member</span></li><li><b>Australian Tamil Chamber of Commerce</b><span class="soft">Student member</span></li><li><b>Law Institute of Victoria</b><span class="soft">Student member</span></li><li><b>Asian Australian Lawyers Association</b><span class="soft">Student member</span></li><li><b>Australian Computer Society</b><span class="soft">Associate</span></li><li><b>IEEE</b><span class="soft">Member</span></li></ul></div>
+  </div>
+</div></section>
 
-  <section class="pub" id="writing">
-    <div class="wrap split">
-      <h2 class="sec">Published <em>writing</em></h2>
-      <div class="publist">
-        <a class="art" href="https://www.aspistrategist.org.au/australian-research-needs-to-be-protected-like-critical-infrastructure/">
-          <span class="artsrc"><img src="assets/orgs/aspi.webp" alt="" width="40" height="40" loading="lazy" decoding="async">The Strategist · Australian Strategic Policy Institute</span>
-          <span class="arttitle">Australian research needs to be protected like critical infrastructure</span>
-          <span class="artmeta">16 October 2026 · Read the article <span class="arr" aria-hidden="true">↗</span></span>
-        </a>
-        <a class="art" href="https://www.linkedin.com/pulse/unlocking-junior-engineering-talent-australian-force-jegarajasingham-alvic/">
-          <span class="artsrc"><span class="inmark" aria-hidden="true">in</span>LinkedIn article</span>
-          <span class="arttitle">Unlocking Junior Engineering Talent in the Australian Defence Force</span>
-          <span class="artmeta">4 October 2026 · Read the article <span class="arr" aria-hidden="true">↗</span></span>
-        </a>
-        <p class="artnote">Author page: <a href="https://www.aspistrategist.org.au/author/gobi-jegarajasingham">aspistrategist.org.au/author/gobi-jegarajasingham</a></p>
-        <h3 class="newshead">In the news</h3>
-        <a class="art" href="https://endeavourhillshallamdoveton.starcommunity.com.au/news/2026-07-13/bazaar-trader-takes-market-to-vcat/">
-          <span class="artsrc"><span class="newsmark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H6a2 2 0 0 1-2-2V5z"/><path d="M17 8h3v9a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12h7M7 15h4"/></svg></span>Star Journal · Endeavour Hills Hallam Doveton</span>
-          <span class="arttitle">Bazaar trader takes Market to VCAT</span>
-          <span class="artdesc">Gobi acted as an authorised lay representative at VCAT for a long-term Dandenong Market Bazaar trader seeking an injunction, compensation and reinstatement over the Bazaar redevelopment.</span>
-          <span class="artmeta">13 July 2026 · Read the article <span class="arr" aria-hidden="true">↗</span></span>
-        </a>
-      </div>
-    </div>
-  </section>
+<section class="s" id="writing"><div class="in cols">
+  <h2>Writing</h2>
+  <ul class="reads">
+    <li><a href="https://www.aspistrategist.org.au/australian-research-needs-to-be-protected-like-critical-infrastructure/"><b>Australian research needs to be protected like critical infrastructure</b><span class="soft src">The Strategist, Australian Strategic Policy Institute</span><time datetime="2026-10-16">16 October 2026</time></a></li>
+    <li><a href="https://www.linkedin.com/pulse/unlocking-junior-engineering-talent-australian-force-jegarajasingham-alvic/"><b>Unlocking Junior Engineering Talent in the Australian Defence Force</b><span class="soft src">LinkedIn article</span><time datetime="2026-10-04">4 October 2026</time></a></li>
+  </ul>
+</div></section>
 
-  <section class="tl" id="timeline">
-    <div class="wrap">
-      <div class="head"><h2 class="sec">The <em>record</em></h2></div>
-      <div class="controls">
-        <div class="pills" role="group" aria-label="Filter timeline" id="filters"></div>
-        <div class="pills viewsw" role="group" aria-label="Arrange timeline" id="view"><button type="button" data-v="chapter" aria-pressed="true">By chapter</button><button type="button" data-v="year" aria-pressed="false">By year</button></div>
-        <div class="search">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input type="search" id="q" enterkeyhint="search" autocapitalize="off" spellcheck="false" placeholder="Search the timeline" aria-label="Search the timeline" autocomplete="off">
-          <button type="button" id="clearQ" aria-label="Clear search" hidden>×</button>
-        </div>
-        <p class="count" id="count" aria-live="polite"></p>
-      </div>
-      <div class="body">
-        <nav class="rail" aria-label="Timeline chapters" id="rail"></nav>
-        <div class="spine" id="spine"><noscript><ul class="nsrec"><li><strong>Co-founder &amp; Chief Executive Officer</strong> — JEGASEC Pty Ltd · 2026 – Present</li><li><strong>Juris Doctor</strong> — Monash University · 2026 – Present</li><li><strong>Australian research needs to be protected like critical infrastructure</strong> — The Strategist (ASPI) · 16 Oct 2026</li><li><strong>Unlocking Junior Engineering Talent in the Australian Defence Force</strong> — LinkedIn article · 4 Oct 2026</li><li><strong>Electronics Engineering Officer</strong> — Royal Australian Air Force · 2024 – 2026</li><li><strong>Chief Data Manager, Electronic Warfare</strong> — Royal Australian Air Force · 2025</li><li><strong>Trainee Officer</strong> — Australian Army · 2021 – 2023</li><li><strong>Bachelor of Computing and Cybersecurity</strong> — UNSW Canberra at the Australian Defence Force Academy · 2021 – 2023</li><li><strong>Authorised lay representative, Dandenong Market Bazaar trader</strong> — Victorian Civil and Administrative Tribunal · 2026</li><li><strong>Operational member</strong> — Victoria State Emergency Service · Volunteer</li><li><strong>Volunteer</strong> — Legacy Australia</li><li><strong>Volunteer</strong> — Cancer Council</li><li><strong>Volunteer</strong> — The Salvation Army</li><li><strong>Volunteer</strong> — Ping-Pong-a-thon Australia</li><li><strong>Community member</strong> — Greater Dandenong Chamber of Commerce</li><li><strong>Student member</strong> — Australian Tamil Chamber of Commerce</li><li><strong>Student member</strong> — Law Institute of Victoria</li><li><strong>Student member</strong> — Asian Australian Lawyers Association</li><li><strong>Associate</strong> — Australian Computer Society</li><li><strong>Member</strong> — IEEE</li></ul></noscript></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="faq" id="questions">
-    <div class="wrap split">
-      <h2 class="sec">Common <em>questions</em></h2>
-      <div>
-        <details><summary>Where does Gobi live?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>Dandenong North, in the City of Greater Dandenong.</p></div></details>
-        <details><summary>What is his military background?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>He is a veteran who served in the Australian Army as a trainee officer and in the Royal Australian Air Force as an Electronics Engineering Officer. His Air Force work included electronic warfare data management.</p></div></details>
-        <details><summary>What does JEGASEC do?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>JEGASEC Pty Ltd (ACN 701 612 277) is an Australian cybersecurity and compliance company. Its product, FleetShield, turns fleet tracker data into evidence for insurers and auditors. It also advises small and medium businesses on cyber governance, risk and compliance.</p></div></details>
-        <details><summary>What is he studying?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>A Juris Doctor (a graduate law degree) at Monash University. He already holds a Bachelor of Computing and Cybersecurity from UNSW Canberra at the Australian Defence Force Academy.</p></div></details>
-        <details><summary>How does he contribute locally?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>He is an operational member of the Victoria State Emergency Service and has volunteered with Legacy Australia, Cancer Council, The Salvation Army and Ping-Pong-a-thon Australia. In 2026 he acted as an authorised lay representative at VCAT for a long-term Dandenong Market Bazaar trader, as reported by the Star Journal.</p></div></details>
-        <details><summary>How can media get in touch?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>Email gobi@jegasec.com. Business enquiries for JEGASEC go to hello@jegasec.com.</p></div></details>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <div class="wrap split">
-      <h2 class="sec">Get in <em>touch</em></h2>
-      <div>
-        <div class="clist">
-          <div class="citem"><span>General and media</span><a href="mailto:gobi@jegasec.com">gobi@jegasec.com</a><button type="button" class="btn" data-copy="gobi@jegasec.com">Copy</button></div>
-          <div class="citem jcard"><a class="jlogo" href="https://jegasec.com/" aria-label="JEGASEC website"><img src="assets/jegasec-logo.svg" alt="" width="30" height="30"><span><b>JEGA<em>SEC</em></b><small>Australian engineered</small></span></a><span>JEGASEC business</span><a href="mailto:hello@jegasec.com">hello@jegasec.com</a><button type="button" class="btn" data-copy="hello@jegasec.com">Copy</button></div>
-          <div class="citem"><span>LinkedIn</span><a href="https://www.linkedin.com/in/gobi-jegarajasingham/">linkedin.com/in/gobi-jegarajasingham</a><a class="btn" href="https://www.linkedin.com/in/gobi-jegarajasingham/">Open ↗</a></div>
-          <div class="citem"><span>Code</span><a href="https://github.com/gobijega">github.com/gobijega</a><a class="btn" href="https://github.com/gobijega">Open ↗</a></div>
-        </div>
-        <p class="note">Spotted something out of date or inaccurate? Email and it will be corrected.</p>
-      </div>
-    </div>
-  </section>
+<section class="s" id="contact"><div class="in cols">
+  <h2>Get in touch</h2>
+  <div>
+    <p class="big" style="margin-bottom:36px">I am always glad to hear from people around Dandenong, whether it is about something local, work or an idea.</p>
+    <dl class="ways">
+      <div><dt>General and media</dt><dd><a class="link" href="mailto:gobi@jegasec.com">gobi@jegasec.com</a></dd></div>
+      <div><dt>JEGASEC business</dt><dd><a class="link" href="mailto:hello@jegasec.com">hello@jegasec.com</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a class="link" href="https://www.linkedin.com/in/gobi-jegarajasingham/">Gobi Jegarajasingham</a></dd></div>
+      <div><dt>GitHub</dt><dd><a class="link" href="https://github.com/gobijega">gobijega</a></dd></div>
+    </dl>
+    <p class="fix soft">Spotted something out of date or inaccurate? Email me and I will correct it.</p>
+  </div>
+</div></section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 Gobi Jegarajasingham. Personal website; views are his own. Last updated 18 December 2026.</span>
-    <button type="button" class="totop" id="totop">Back to top <span class="up" aria-hidden="true">↑</span></button>
-  </div>
-</footer>
-
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<footer><div class="in">© 2026 Gobi Jegarajasingham. Views are my own. JEGASEC Pty Ltd, ACN 701 612 277. Last updated 18 December 2026.</div></footer>
 
 <script>
 {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const $ = id => document.getElementById(id);
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-  const toastEl = $('toast'); let tt;
-  const toast = msg => { toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove('show'), 2200); };
-  const confirm = btn => {
-    if (!btn || !btn.classList.contains('btn')) return;
-    if (!btn.dataset.label) btn.dataset.label = btn.innerHTML;
-    btn.classList.add('done'); btn.textContent = 'Copied ✓';
-    clearTimeout(btn._t); btn._t = setTimeout(() => { btn.classList.remove('done'); btn.innerHTML = btn.dataset.label; }, 1600);
-  };
-  const copy = async (text, label, btn) => {
-    try { await navigator.clipboard.writeText(text); toast(label + ' copied'); confirm(btn); }
-    catch (e) { toast('Copy failed — select the text instead'); }
-  };
-  document.addEventListener('click', e => { const b = e.target.closest('[data-copy]'); if (b) copy(b.dataset.copy, 'Email', b); });
-
-  const root = document.documentElement;
-  try { const t = localStorage.getItem('gj-theme'); if (t) root.dataset.theme = t; } catch (e) {}
-  $('theme').addEventListener('click', () => {
-    root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
-    try { localStorage.setItem('gj-theme', root.dataset.theme); } catch (e) {}
-  });
-
-  const words = ['security', 'technology', 'the law', 'service'];
-  let wi = 0; const rot = $('rot');
-  if (!reduce) setInterval(() => {
-    rot.classList.add('out');
-    setTimeout(() => { wi = (wi + 1) % words.length; rot.textContent = words[wi]; rot.classList.remove('out'); }, 350);
-  }, 2600);
-
-  const s = $('bioShort'), l = $('bioLong');
-  const show = full => { l.hidden = !full; s.hidden = full; $('bLong').setAttribute('aria-pressed', full); $('bShort').setAttribute('aria-pressed', !full); };
-  $('bShort').addEventListener('click', () => show(false));
-  $('bLong').addEventListener('click', () => show(true));
-  $('copyBio').addEventListener('click', e => copy([...(l.hidden ? s : l).querySelectorAll('p')].map(p => p.textContent).join('\n\n'), 'Biography', e.currentTarget));
-
-  const groups = [{id:'now',label:'Now'},{id:'service',label:'Service'},{id:'study',label:'Study'},{id:'community',label:'Community'}];
-  const kinds = [{id:'all',label:'All'},{id:'work',label:'Work'},{id:'service',label:'Service'},{id:'education',label:'Education'},{id:'writing',label:'Writing'},{id:'community',label:'Community'}];
-  const items = [
-    {g:'now', kind:'work', now:true, mark:'JS', y:2026, logo:'assets/jegasec-logo.svg', title:'Co-founder & Chief Executive Officer', meta:'JEGASEC Pty Ltd · 2026 – Present',
-      more:{p:'Leads JEGASEC Pty Ltd (ACN 701 612 277), an Australian cybersecurity and compliance company:', list:['FleetShield — turns fleet tracker data into evidence for insurers and auditors.','Advisory — cyber governance, risk and compliance advice for small and medium businesses.'], link:['jegasec.com','https://jegasec.com/']}},
-    {g:'now', kind:'education', now:true, mark:'MU', y:2026, org:'monash', title:'Juris Doctor', meta:'Monash University · 2026 – Present',
-      more:{p:'A graduate law degree. Completed units include Contract Law, Criminal Law and Procedure, and Public Law and Statutory Interpretation.'}},
-    {g:'now', kind:'writing', mark:'AS', y:2026, org:'aspi', title:'Australian research needs to be protected like critical infrastructure', meta:'The Strategist (ASPI) · 16 Oct 2026', more:{p:'Commentary published by the Australian Strategic Policy Institute on protecting Australian research.', link:['Read on The Strategist','https://www.aspistrategist.org.au/australian-research-needs-to-be-protected-like-critical-infrastructure/']}},
-    {g:'now', kind:'writing', mark:'in', y:2026, title:'Unlocking Junior Engineering Talent in the Australian Defence Force', meta:'LinkedIn article · 4 Oct 2026', more:{p:'On technical mentorship, talent management, digital infrastructure and meaningful early-career engineering work in the ADF.', link:['Read on LinkedIn','https://www.linkedin.com/pulse/unlocking-junior-engineering-talent-australian-force-jegarajasingham-alvic/']}},
-    {g:'service', kind:'service', mark:'AF', y:2024, title:'Electronics Engineering Officer', meta:'Royal Australian Air Force · 2024 – 2026'},
-    {g:'service', kind:'service', mark:'DM', y:2025, title:'Chief Data Manager, Electronic Warfare', meta:'Royal Australian Air Force · 2025'},
-    {g:'service', kind:'service', mark:'AR', y:2021, title:'Trainee Officer', meta:'Australian Army · 2021 – 2023'},
-    {g:'study', kind:'education', mark:'UC', y:2021, org:'unsw', title:'Bachelor of Computing and Cybersecurity', meta:'UNSW Canberra at the Australian Defence Force Academy · 2021 – 2023'},
-    {g:'community', kind:'community', mark:'VC', y:2026, title:'Authorised lay representative, Dandenong Market Bazaar trader', meta:'Victorian Civil and Administrative Tribunal · 2026', more:{p:'Authorised by VCAT as a lay representative for a long-term Dandenong Market Bazaar trader over the Bazaar redevelopment, while studying law. Reported by the Star Journal, 13 July 2026.', link:['Read the Star Journal report','https://endeavourhillshallamdoveton.starcommunity.com.au/news/2026-07-13/bazaar-trader-takes-market-to-vcat/']}},
-    {g:'community', kind:'community', now:true, mark:'SE', org:'ses', title:'Operational member', meta:'Victoria State Emergency Service · Volunteer'},
-    {g:'community', kind:'community', mark:'LG', org:'legacy', title:'Volunteer', meta:'Legacy Australia'},
-    {g:'community', kind:'community', mark:'CC', org:'cancer-council', title:'Volunteer', meta:'Cancer Council'},
-    {g:'community', kind:'community', mark:'SA', org:'salvation-army', title:'Volunteer', meta:'The Salvation Army'},
-    {g:'community', kind:'community', mark:'PP', org:'pingpongathon', title:'Volunteer', meta:'Ping-Pong-a-thon Australia'},
-    {g:'community', kind:'community', mark:'GD', title:'Community member', meta:'Greater Dandenong Chamber of Commerce'},
-    {g:'community', kind:'community', mark:'AT', title:'Student member', meta:'Australian Tamil Chamber of Commerce'},
-    {g:'community', kind:'community', mark:'LI', title:'Student member', meta:'Law Institute of Victoria'},
-    {g:'community', kind:'community', mark:'AA', title:'Student member', meta:'Asian Australian Lawyers Association'},
-    {g:'community', kind:'community', mark:'AC', org:'acs', title:'Associate', meta:'Australian Computer Society'},
-    {g:'community', kind:'community', mark:'IE', title:'Member', meta:'IEEE'}
-  ];
-  items.forEach((it, i) => { it.id = 'i' + i; it.text = [it.title, it.meta, it.more && it.more.p, it.more && (it.more.list || []).join(' ')].join(' ').toLowerCase(); });
-  const kindLabel = Object.fromEntries(kinds.map(k => [k.id, k.label]));
-  let filter = 'all', query = '', view = 'chapter';
-  const open = new Set();
-
-  const hl = (str) => {
-    const safe = esc(str);
-    if (!query) return safe;
-    const q = esc(query).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    return safe.replace(new RegExp('(' + q + ')', 'ig'), '<mark>$1</mark>');
-  };
-
-  const fEl = $('filters'), rail = $('rail'), spine = $('spine');
-  fEl.innerHTML = kinds.map(k => `<button type="button" data-k="${k.id}" aria-pressed="${k.id === 'all'}">${esc(k.label)}</button>`).join('');
-
-  const cardHTML = i => {
-    const expandable = !!i.more;
-    const head = `
-      ${i.org ? `<span class="mark org" aria-hidden="true"><img src="assets/orgs/${esc(i.org)}.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span>` : i.logo ? `<span class="mark logo" aria-hidden="true"><img src="${esc(i.logo)}" alt="" width="34" height="34" loading="lazy" decoding="async"></span>` : `<span class="mark" aria-hidden="true">${esc(i.mark)}</span>`}
-      <span class="t"><span class="h3">${hl(i.title)}</span><span class="meta" style="display:block">${hl(i.meta)}</span></span>
-      <span class="right"><span class="badge${i.kind === 'work' ? ' work' : ''}">${esc(kindLabel[i.kind])}</span>${expandable ? '<span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span>' : ''}</span>`;
-    const m = i.more;
-    const body = expandable ? `<div class="more" id="m-${i.id}"><div><div class="inner">
-        ${m.p ? `<p>${hl(m.p)}</p>` : ''}
-        ${m.list ? `<ul>${m.list.map(x => `<li>${hl(x)}</li>`).join('')}</ul>` : ''}
-        ${m.fine ? `<p class="fine">${esc(m.fine)}</p>` : ''}
-        ${m.link ? `<a class="btn" href="${esc(m.link[1])}">${esc(m.link[0])} ↗</a>` : ''}
-      </div></div></div>` : '';
-    const isOpen = expandable && (open.has(i.id) || (query && i.more && i.text.includes(query)));
-    return `<article class="card${i.now ? ' now' : ''}${isOpen ? ' open' : ''}" data-id="${i.id}" style="view-transition-name:c-${i.id}"><span class="spot"></span>
-      ${expandable ? `<button type="button" class="chead" aria-expanded="${isOpen}" aria-controls="m-${i.id}">${head}</button>` : `<div class="chead">${head}</div>`}
-      ${body}</article>`;
-  };
-
-  let cardIO, railIO;
-  const render = () => {
-    const match = i => (filter === 'all' || i.kind === filter) && (!query || i.text.includes(query));
-    const gs = view === 'year'
-      ? [...new Set(items.filter(i => i.y).map(i => i.y))].sort((a, b) => b - a).map(y => ({id:'y' + y, label:String(y)})).concat([{id:'ongoing', label:'Ongoing'}])
-      : groups;
-    const gid = i => view === 'year' ? (i.y ? 'y' + i.y : 'ongoing') : i.g;
-    const shown = gs.map(g => ({...g, list: items.filter(i => gid(i) === g.id && match(i))})).filter(g => g.list.length);
-    const n = shown.reduce((a, g) => a + g.list.length, 0);
-    $('count').textContent = (filter === 'all' && !query) ? `${items.length} entries` : `Showing ${n} of ${items.length}`;
-    rail.innerHTML = shown.map((g, k) => `<a href="#tl-${g.id}" class="${k === 0 ? 'on' : ''}">${esc(g.label)}</a>`).join('');
-    spine.innerHTML = shown.length ? shown.map(g => `<div class="group" id="tl-${g.id}"><p class="glabel">${esc(g.label)}</p>${g.list.map(cardHTML).join('')}</div>`).join('')
-      : `<p class="empty">No entries match “${esc(query)}”.</p>`;
-    wire();
-  };
-
-  const wire = () => {
-    if (cardIO) cardIO.disconnect();
-    if (railIO) railIO.disconnect();
-    const cards = spine.querySelectorAll('.card');
-    if (reduce) cards.forEach(c => c.classList.add('in'));
-    else {
-      cardIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in', 'lit'); cardIO.unobserve(e.target); } }), {threshold:.15});
-      cards.forEach(c => cardIO.observe(c));
-    }
-    const links = [...rail.querySelectorAll('a')];
-    railIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), {rootMargin:'-30% 0px -60% 0px'});
-    spine.querySelectorAll('.group').forEach(g => railIO.observe(g));
-    requestAnimationFrame(progress);
-  };
-
-  spine.addEventListener('click', e => {
-    const b = e.target.closest('button.chead'); if (!b) return;
-    const card = b.closest('.card'), id = card.dataset.id;
-    const isOpen = card.classList.toggle('open');
-    b.setAttribute('aria-expanded', isOpen);
-    isOpen ? open.add(id) : open.delete(id);
-  });
-  spine.addEventListener('pointermove', e => {
-    const c = e.target.closest('.card'); if (!c) return;
-    const r = c.getBoundingClientRect();
-    c.style.setProperty('--x', (e.clientX - r.left) + 'px');
-    c.style.setProperty('--y', (e.clientY - r.top) + 'px');
-  });
-
-  const morph = fn => (!reduce && document.startViewTransition) ? document.startViewTransition(fn) : fn();
-  const vEl = $('view');
-  vEl.addEventListener('click', e => {
-    const b = e.target.closest('button'); if (!b) return;
-    view = b.dataset.v;
-    vEl.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-    morph(render); thumbs();
-  });
-  fEl.addEventListener('click', e => {
-    const b = e.target.closest('button'); if (!b) return;
-    filter = b.dataset.k;
-    fEl.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-    morph(render); thumbs();
-  });
-  fEl.addEventListener('keydown', e => {
-    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-    const bs = [...fEl.querySelectorAll('button')], i = bs.indexOf(document.activeElement);
-    if (i < 0) return;
-    const nb = bs[(i + (e.key === 'ArrowRight' ? 1 : -1) + bs.length) % bs.length];
-    nb.focus(); nb.click();
-  });
-
-  const q = $('q'), clearQ = $('clearQ'); let qt;
-  q.addEventListener('input', () => {
-    clearTimeout(qt);
-    qt = setTimeout(() => { query = q.value.trim().toLowerCase(); clearQ.hidden = !query; render(); }, 120);
-  });
-  clearQ.addEventListener('click', () => { q.value = ''; query = ''; clearQ.hidden = true; render(); q.focus(); });
-  document.addEventListener('keydown', e => {
-    if (e.key === '/' && document.activeElement !== q && !/input|textarea/i.test(document.activeElement.tagName)) { e.preventDefault(); q.focus(); q.scrollIntoView({block:'center', behavior: reduce ? 'auto' : 'smooth'}); }
-    if (e.key === 'Escape' && document.activeElement === q) { clearQ.click(); }
-  });
-
-  const bar = $('progress');
-  const progress = () => {
-    const h = document.documentElement;
-    const p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
-    bar.style.transform = `scaleX(${p})`;
-    const r = spine.getBoundingClientRect();
-    const sp = Math.min(1, Math.max(0, (innerHeight * .6 - r.top) / Math.max(1, r.height)));
-    spine.style.setProperty('--p', sp);
-  };
-  let ticking = false;
-  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; progress(); }); } }, {passive:true});
-  addEventListener('resize', progress);
-
-  const nav = [...$('mainnav').querySelectorAll('a')];
-  const navIO = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    const id = e.target.classList.contains('hero') ? 'top' : e.target.id;
-    nav.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id));
-    thumbs();
-  }), {rootMargin:'-40% 0px -55% 0px'});
-  ['about','writing','timeline','questions','contact'].forEach(id => navIO.observe($(id)));
-  navIO.observe(document.querySelector('.hero'));
-
-
-  const nums = [...document.querySelectorAll('.num')];
-  const count = el => {
-    const to = +el.dataset.to, t0 = performance.now(), dur = 900;
-    const step = t => { const p = Math.min(1, (t - t0) / dur); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); };
-    el.textContent = '0'; requestAnimationFrame(step);
-  };
-  if (!reduce) {
-    const numIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { count(e.target); numIO.unobserve(e.target); } }), {threshold:.6});
-    nums.forEach(n => numIO.observe(n));
-  }
-  $('share').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(location.href.split('#')[0]); toast('Link copied'); }
-    catch (e) { toast('Copy failed — use the address bar'); }
-  });
-
-  const groupsWithThumb = [...document.querySelectorAll('.pills')];
-  groupsWithThumb.forEach(g => { const t = document.createElement('span'); t.className = 'thumb'; t.setAttribute('aria-hidden', 'true'); g.prepend(t); g.classList.add('has-thumb'); });
-  function thumbs() {
-    // Measure everything first, then write, so the browser lays the page out once
-    groupsWithThumb.map(g => {
-      const t = g.querySelector(':scope > .thumb');
-      const a = g.querySelector(':scope > .on, :scope > [aria-pressed="true"]');
-      return {t, box: a && a.offsetParent ? [a.offsetWidth, a.offsetHeight, a.offsetLeft, a.offsetTop] : null};
-    }).forEach(({t, box}) => {
-      if (!t) return;
-      if (!box) { t.classList.remove('ready'); return; }
-      t.style.width = box[0] + 'px'; t.style.height = box[1] + 'px';
-      t.style.transform = `translate(${box[2]}px, ${box[3]}px)`;
-      requestAnimationFrame(() => t.classList.add('ready'));
-    });
-  }
-  addEventListener('resize', thumbs);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(thumbs);
-  ['bShort','bLong'].forEach(id => $(id).addEventListener('click', thumbs));
-
-  const hdr = document.querySelector('header');
-  const menuBtn = $('menu'), menuNav = $('mainnav');
-  const setMenu = on => { menuNav.classList.toggle('open', on); menuBtn.setAttribute('aria-expanded', on); menuBtn.setAttribute('aria-label', on ? 'Close menu' : 'Menu'); };
-  menuBtn.addEventListener('click', () => setMenu(!menuNav.classList.contains('open')));
-  menuNav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
-  document.addEventListener('click', e => { if (!hdr.contains(e.target)) setMenu(false); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && menuNav.classList.contains('open')) { setMenu(false); menuBtn.focus(); } });
-  const onScroll = () => hdr.classList.toggle('compact', scrollY > 40);
-  addEventListener('scroll', onScroll, {passive:true}); onScroll();
-  const secIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('drawn'); secIO.unobserve(e.target); } }), {threshold:.4});
-  document.querySelectorAll('.sec').forEach(h => reduce ? h.classList.add('drawn') : secIO.observe(h));
-  const sg = document.querySelector('.statgrid');
-  const sgIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { sg.classList.add('seen'); sgIO.disconnect(); } }), {threshold:.4});
-  sgIO.observe(sg);
-  $('totop').addEventListener('click', () => scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'}));
-
-  render();
-  requestAnimationFrame(thumbs);
+  const $ = id => document.getElementById(id), nav = $('nav'), menu = $('menu');
+  const set = on => { nav.classList.toggle('open', on); menu.setAttribute('aria-expanded', on); menu.textContent = on ? 'Close' : 'Menu'; };
+  menu.addEventListener('click', () => set(!nav.classList.contains('open')));
+  nav.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); menu.focus(); } });
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const a = nav.querySelector('a[href="#' + e.target.id + '"]');
+    if (e.isIntersecting) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+  }), {rootMargin: '-45% 0px -54% 0px'});
+  document.querySelectorAll('section[id]').forEach(s => io.observe(s));
 }
 </script>
 </body>

@@ -42,10 +42,12 @@
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://gobijegarajasingham.com/#website","url":"https://gobijegarajasingham.com/","name":"Gobi Jegarajasingham","inLanguage":"en-AU","publisher":{"@id":"https://gobijegarajasingham.com/#person"}},{"@type":"ProfilePage","@id":"https://gobijegarajasingham.com/#profile","url":"https://gobijegarajasingham.com/","name":"Gobi Jegarajasingham · Co-founder & CEO, JEGASEC · Dandenong North","isPartOf":{"@id":"https://gobijegarajasingham.com/#website"},"about":{"@id":"https://gobijegarajasingham.com/#person"},"mainEntity":{"@id":"https://gobijegarajasingham.com/#person"},"inLanguage":"en-AU","dateModified":"2026-12-18","primaryImageOfPage":{"@id":"https://gobijegarajasingham.com/#portrait"}},{"@type":"ImageObject","@id":"https://gobijegarajasingham.com/#portrait","url":"https://gobijegarajasingham.com/assets/gobi-portrait.jpg","contentUrl":"https://gobijegarajasingham.com/assets/gobi-portrait.jpg","width":900,"height":1125,"caption":"Gobi Jegarajasingham"},{"@type":"Person","@id":"https://gobijegarajasingham.com/#person","name":"Gobi Jegarajasingham","givenName":"Gobi","familyName":"Jegarajasingham","url":"https://gobijegarajasingham.com/","image":{"@id":"https://gobijegarajasingham.com/#portrait"},"description":"Australian technology entrepreneur, cybersecurity specialist and veteran. Co-founder and CEO of JEGASEC Pty Ltd, Juris Doctor student at Monash University and operational member of the Victoria State Emergency Service.","jobTitle":"Co-founder and CEO","worksFor":{"@type":"Organization","name":"JEGASEC Pty Ltd","url":"https://jegasec.com/","logo":"https://jegasec.com/logo-mark.svg"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"UNSW Canberra","sameAs":"https://www.unsw.edu.au/canberra"},{"@type":"EducationalOrganization","name":"Australian Defence Force Academy"}],"affiliation":[{"@type":"CollegeOrUniversity","name":"Monash University","url":"https://www.monash.edu/"},{"@type":"GovernmentOrganization","name":"Victoria State Emergency Service","url":"https://www.ses.vic.gov.au/"}],"memberOf":[{"@type":"Organization","name":"Australian Computer Society","url":"https://www.acs.org.au/"},{"@type":"Organization","name":"IEEE","url":"https://www.ieee.org/"}],"hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"degree","name":"Bachelor of Computing and Cybersecurity","recognizedBy":{"@type":"CollegeOrUniversity","name":"UNSW Canberra"}},"knowsAbout":["Cybersecurity","Electronic warfare","Fleet telematics","Law","Defence technology","Local community"],"address":{"@type":"PostalAddress","addressLocality":"Dandenong North","addressRegion":"VIC","addressCountry":"AU"},"email":"mailto:gobi@jegasec.com","sameAs":["https://www.linkedin.com/in/gobi-jegarajasingham/","https://www.aspistrategist.org.au/author/gobi-jegarajasingham","https://github.com/gobijega"]},{"@type":"Article","headline":"Australian research needs to be protected like critical infrastructure","url":"https://www.aspistrategist.org.au/australian-research-needs-to-be-protected-like-critical-infrastructure/","datePublished":"2026-10-16","author":{"@id":"https://gobijegarajasingham.com/#person"},"publisher":{"@type":"Organization","name":"Australian Strategic Policy Institute"}},{"@type":"Article","headline":"Unlocking Junior Engineering Talent in the Australian Defence Force","url":"https://www.linkedin.com/pulse/unlocking-junior-engineering-talent-australian-force-jegarajasingham-alvic/","datePublished":"2026-10-04","author":{"@id":"https://gobijegarajasingham.com/#person"}}]}
 </script>
 <script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Newsreader;font-style:normal;font-weight:400 500;font-display:swap;src:url(assets/fonts/newsreader.woff2) format('woff2')}
+@font-face{font-family:Newsreader;font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/newsreader-italic.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/fonts/inter.woff2) format('woff2')}
 /* VOICE: warm first-person greeting, then a plain factual record a stranger can check
    IDEA: a service record laid out as one continuous timeline you can search and open
    PICTURE: the professional portrait, framed like a print; a timeline spine that fills as you read
@@ -372,6 +374,16 @@ header.compact .who strong{font-size:20px}
   .more .inner{margin:0 16px 16px}
   .group + .group{margin-top:32px}
   .faq summary{font-size:20px}
+  /* Contact: address on the left, its button on the right */
+  .citem{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 12px;padding:14px 16px}
+  .citem>span,.citem>.jlogo{grid-column:1/-1}
+  .citem>.jlogo{margin-bottom:8px}
+  .citem>a:not(.btn){font-size:15px;word-break:normal;overflow-wrap:anywhere}
+  .citem .btn{align-self:center}
+  .clist{gap:12px}
+  .tl,.pub,.faq,.contact{padding:40px 0}
+  /* Show the opening straight away instead of revealing it */
+  .hero h1,.hero h1 .hi,.hero .photo img,.hero .loc,.hero .hello{animation:none}
 }
 </style>
 </head>
@@ -435,7 +447,7 @@ header.compact .who strong{font-size:20px}
       </div>
 
       <figure class="photo" style="margin:0">
-        <img src="assets/gobi-portrait.jpg" alt="Portrait of Gobi Jegarajasingham in a dark suit and white shirt" width="900" height="1125" fetchpriority="high">
+        <img src="assets/gobi-portrait.jpg" srcset="assets/gobi-portrait-480.webp 480w, assets/gobi-portrait-720.webp 720w, assets/gobi-portrait-900.webp 900w" sizes="(max-width:600px) min(340px, calc(100vw - 40px)), 480px" alt="Portrait of Gobi Jegarajasingham in a dark suit and white shirt" width="900" height="1125" fetchpriority="high">
         <figcaption>Gobi Jegarajasingham</figcaption>
       </figure>
     </div>
@@ -484,7 +496,7 @@ header.compact .who strong{font-size:20px}
       <h2 class="sec">Published <em>writing</em></h2>
       <div class="publist">
         <a class="art" href="https://www.aspistrategist.org.au/australian-research-needs-to-be-protected-like-critical-infrastructure/">
-          <span class="artsrc"><img src="assets/orgs/aspi.png" alt="" width="40" height="40">The Strategist · Australian Strategic Policy Institute</span>
+          <span class="artsrc"><img src="assets/orgs/aspi.webp" alt="" width="40" height="40" loading="lazy" decoding="async">The Strategist · Australian Strategic Policy Institute</span>
           <span class="arttitle">Australian research needs to be protected like critical infrastructure</span>
           <span class="artmeta">16 October 2026 · Read the article <span class="arr" aria-hidden="true">↗</span></span>
         </a>
@@ -513,7 +525,7 @@ header.compact .who strong{font-size:20px}
         <div class="pills viewsw" role="group" aria-label="Arrange timeline" id="view"><button type="button" data-v="chapter" aria-pressed="true">By chapter</button><button type="button" data-v="year" aria-pressed="false">By year</button></div>
         <div class="search">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input type="search" id="q" placeholder="Search the timeline" aria-label="Search the timeline" autocomplete="off">
+          <input type="search" id="q" enterkeyhint="search" autocapitalize="off" spellcheck="false" placeholder="Search the timeline" aria-label="Search the timeline" autocomplete="off">
           <button type="button" id="clearQ" aria-label="Clear search" hidden>×</button>
         </div>
         <p class="count" id="count" aria-live="polite"></p>
@@ -643,7 +655,7 @@ header.compact .who strong{font-size:20px}
   const cardHTML = i => {
     const expandable = !!i.more;
     const head = `
-      ${i.org ? `<span class="mark org" aria-hidden="true"><img src="assets/orgs/${esc(i.org)}.png" alt=""></span>` : i.logo ? `<span class="mark logo" aria-hidden="true"><img src="${esc(i.logo)}" alt=""></span>` : `<span class="mark" aria-hidden="true">${esc(i.mark)}</span>`}
+      ${i.org ? `<span class="mark org" aria-hidden="true"><img src="assets/orgs/${esc(i.org)}.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span>` : i.logo ? `<span class="mark logo" aria-hidden="true"><img src="${esc(i.logo)}" alt="" width="34" height="34" loading="lazy" decoding="async"></span>` : `<span class="mark" aria-hidden="true">${esc(i.mark)}</span>`}
       <span class="t"><span class="h3">${hl(i.title)}</span><span class="meta" style="display:block">${hl(i.meta)}</span></span>
       <span class="right"><span class="badge${i.kind === 'work' ? ' work' : ''}">${esc(kindLabel[i.kind])}</span>${expandable ? '<span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span>' : ''}</span>`;
     const m = i.more;
@@ -687,7 +699,7 @@ header.compact .who strong{font-size:20px}
     const links = [...rail.querySelectorAll('a')];
     railIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), {rootMargin:'-30% 0px -60% 0px'});
     spine.querySelectorAll('.group').forEach(g => railIO.observe(g));
-    progress();
+    requestAnimationFrame(progress);
   };
 
   spine.addEventListener('click', e => {
@@ -746,7 +758,8 @@ header.compact .who strong{font-size:20px}
     const sp = Math.min(1, Math.max(0, (innerHeight * .6 - r.top) / Math.max(1, r.height)));
     spine.style.setProperty('--p', sp);
   };
-  addEventListener('scroll', progress, {passive:true});
+  let ticking = false;
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; progress(); }); } }, {passive:true});
   addEventListener('resize', progress);
 
   const nav = [...$('mainnav').querySelectorAll('a')];
@@ -778,13 +791,16 @@ header.compact .who strong{font-size:20px}
   const groupsWithThumb = [...document.querySelectorAll('.pills')];
   groupsWithThumb.forEach(g => { const t = document.createElement('span'); t.className = 'thumb'; t.setAttribute('aria-hidden', 'true'); g.prepend(t); g.classList.add('has-thumb'); });
   function thumbs() {
-    groupsWithThumb.forEach(g => {
+    // Measure everything first, then write, so the browser lays the page out once
+    groupsWithThumb.map(g => {
       const t = g.querySelector(':scope > .thumb');
       const a = g.querySelector(':scope > .on, :scope > [aria-pressed="true"]');
+      return {t, box: a && a.offsetParent ? [a.offsetWidth, a.offsetHeight, a.offsetLeft, a.offsetTop] : null};
+    }).forEach(({t, box}) => {
       if (!t) return;
-      if (!a || !a.offsetParent) { t.classList.remove('ready'); return; }
-      t.style.width = a.offsetWidth + 'px'; t.style.height = a.offsetHeight + 'px';
-      t.style.transform = `translate(${a.offsetLeft}px, ${a.offsetTop}px)`;
+      if (!box) { t.classList.remove('ready'); return; }
+      t.style.width = box[0] + 'px'; t.style.height = box[1] + 'px';
+      t.style.transform = `translate(${box[2]}px, ${box[3]}px)`;
       requestAnimationFrame(() => t.classList.add('ready'));
     });
   }
@@ -809,7 +825,7 @@ header.compact .who strong{font-size:20px}
   $('totop').addEventListener('click', () => scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'}));
 
   render();
-  thumbs();
+  requestAnimationFrame(thumbs);
 }
 </script>
 </body>

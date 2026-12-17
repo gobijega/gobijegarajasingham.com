@@ -6,10 +6,10 @@ A single static page — `index.html` plus the `assets/` folder (photos, the JEG
 
 ## Deploying
 
-Hosted on Cloudflare Pages with the custom domain `gobijegarajasingham.com` (and `www`).
+Hosted as a Cloudflare Worker with static assets (`gobijegarajasingham-com`), on the custom domain `gobijegarajasingham.com`. Pushing to `main` deploys automatically. There is no build step.
 
-- **Git-connected Pages project:** pushing to `main` deploys automatically. Build command: none. Output directory: `/`.
-- **Direct-upload Pages project:** zip `index.html` and `assets/` and drag the zip into the project's *Create new deployment*.
+- `wrangler.jsonc` holds the hosting settings, including serving `404.html` for addresses that don't exist.
+- `.assetsignore` lists repo files that are not published.
 
 ## Editing
 

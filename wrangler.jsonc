@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers static site. "name" must match the Worker in the Cloudflare dashboard.
+  "name": "gobijegarajasingham-com",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    // Serve 404.html, with a 404 status, for addresses that don't exist
+    "not_found_handling": "404-page"
+  }
+}

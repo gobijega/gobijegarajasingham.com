@@ -2,7 +2,7 @@
 
 Personal website of Gobi Jegarajasingham.
 
-A single static page — `index.html` plus the `assets/` folder (photos, the JEGASEC and JEGACAP marks, and organisation logos). No build step.
+A single static page — `index.html` plus the `assets/` folder (photos, the JEGASEC mark, and organisation logos). No build step.
 
 ## Deploying
 

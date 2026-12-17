@@ -65,7 +65,7 @@ html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
 a{color:inherit}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
-.wrap{max-width:1140px;margin:0 auto;padding:0 max(4vw,20px)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
 
 .progress{position:fixed;inset:0 0 auto 0;height:2px;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:20}
 
@@ -313,14 +313,14 @@ header.compact .who strong{font-size:20px}
 .menubtn[aria-expanded=true] .m-close{display:inline}
 @media(hover:none){.ico:hover .tip{opacity:0}.ico:hover svg{transform:none}}
 /* Below this width the name, links and buttons no longer fit on one line: links get their own row */
-@media(max-width:1040px){
+@media(max-width:1100px){
   html{scroll-padding-top:148px}
   header .wrap,header.compact .wrap{padding-block:12px 8px;gap:4px 16px}
   header .who strong,header.compact .who strong{font-size:21px}
   #mainnav{order:3;width:100%;margin-left:-18px}
 }
 /* Phones, upright or sideways: links fold into a menu (they stay visible if scripts are off) */
-@media(max-width:700px),(max-width:1040px) and (max-height:500px){
+@media(max-width:700px),(max-width:1100px) and (max-height:500px){
   html{scroll-padding-top:88px}
   header .wrap,header.compact .wrap{flex-wrap:nowrap;padding-block:10px;gap:8px}
   html:not(.js) header .wrap{flex-wrap:wrap}

@@ -41,6 +41,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://gobijegarajasingham.com/#website","url":"https://gobijegarajasingham.com/","name":"Gobi Jegarajasingham","inLanguage":"en-AU","publisher":{"@id":"https://gobijegarajasingham.com/#person"}},{"@type":"ProfilePage","@id":"https://gobijegarajasingham.com/#profile","url":"https://gobijegarajasingham.com/","name":"Gobi Jegarajasingham · Co-founder & CEO, JEGASEC · Dandenong North","isPartOf":{"@id":"https://gobijegarajasingham.com/#website"},"about":{"@id":"https://gobijegarajasingham.com/#person"},"mainEntity":{"@id":"https://gobijegarajasingham.com/#person"},"inLanguage":"en-AU","dateModified":"2026-12-17","primaryImageOfPage":{"@id":"https://gobijegarajasingham.com/#portrait"}},{"@type":"ImageObject","@id":"https://gobijegarajasingham.com/#portrait","url":"https://gobijegarajasingham.com/assets/gobi-portrait.jpg","contentUrl":"https://gobijegarajasingham.com/assets/gobi-portrait.jpg","width":900,"height":1125,"caption":"Gobi Jegarajasingham"},{"@type":"Person","@id":"https://gobijegarajasingham.com/#person","name":"Gobi Jegarajasingham","givenName":"Gobi","familyName":"Jegarajasingham","url":"https://gobijegarajasingham.com/","image":{"@id":"https://gobijegarajasingham.com/#portrait"},"description":"Australian technology entrepreneur and cybersecurity specialist. Co-founder and CEO of JEGASEC Pty Ltd, Juris Doctor student at Monash University and operational member of the Victoria State Emergency Service.","jobTitle":"Co-founder and CEO","worksFor":{"@type":"Organization","name":"JEGASEC Pty Ltd","url":"https://jegasec.com/","logo":"https://jegasec.com/logo-mark.svg"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"UNSW Canberra","sameAs":"https://www.unsw.edu.au/canberra"},{"@type":"EducationalOrganization","name":"Australian Defence Force Academy"}],"affiliation":[{"@type":"CollegeOrUniversity","name":"Monash University","url":"https://www.monash.edu/"},{"@type":"GovernmentOrganization","name":"Victoria State Emergency Service","url":"https://www.ses.vic.gov.au/"}],"memberOf":[{"@type":"Organization","name":"Australian Computer Society","url":"https://www.acs.org.au/"},{"@type":"Organization","name":"IEEE","url":"https://www.ieee.org/"}],"hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"degree","name":"Bachelor of Computing and Cybersecurity","recognizedBy":{"@type":"CollegeOrUniversity","name":"UNSW Canberra"}},"knowsAbout":["Cybersecurity","Electronic warfare","Fleet telematics","Law","Defence technology","Local community"],"address":{"@type":"PostalAddress","addressLocality":"Dandenong North","addressRegion":"VIC","addressCountry":"AU"},"email":"mailto:gobi@jegasec.com","sameAs":["https://www.linkedin.com/in/gobi-jegarajasingham/","https://www.aspistrategist.org.au/author/gobi-jegarajasingham","https://github.com/gobijega"]},{"@type":"Article","headline":"Australian research needs to be protected like critical infrastructure","url":"https://www.aspistrategist.org.au/australian-research-needs-to-be-protected-like-critical-infrastructure/","datePublished":"2026-10-16","author":{"@id":"https://gobijegarajasingham.com/#person"},"publisher":{"@type":"Organization","name":"Australian Strategic Policy Institute"}},{"@type":"Article","headline":"Unlocking Junior Engineering Talent in the Australian Defence Force","url":"https://www.linkedin.com/pulse/unlocking-junior-engineering-talent-australian-force-jegarajasingham-alvic/","datePublished":"2026-10-04","author":{"@id":"https://gobijegarajasingham.com/#person"}}]}
 </script>
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
@@ -305,6 +306,73 @@ header.compact .who strong{font-size:20px}
   .rot.out{transform:none;filter:none}
 }
 .nsrec{list-style:none;margin:0;padding:0;display:grid;gap:12px;line-height:1.5}
+
+/* ---- Tablet and phone ---- */
+.menubtn{display:none}
+.menubtn .m-close,.menubtn[aria-expanded=true] .m-open{display:none}
+.menubtn[aria-expanded=true] .m-close{display:inline}
+@media(hover:none){.ico:hover .tip{opacity:0}.ico:hover svg{transform:none}}
+/* Below this width the name, links and buttons no longer fit on one line: links get their own row */
+@media(max-width:1040px){
+  html{scroll-padding-top:148px}
+  header .wrap,header.compact .wrap{padding-block:12px 8px;gap:4px 16px}
+  header .who strong,header.compact .who strong{font-size:21px}
+  #mainnav{order:3;width:100%;margin-left:-18px}
+}
+/* Phones, upright or sideways: links fold into a menu (they stay visible if scripts are off) */
+@media(max-width:700px),(max-width:1040px) and (max-height:500px){
+  html{scroll-padding-top:88px}
+  header .wrap,header.compact .wrap{flex-wrap:nowrap;padding-block:10px;gap:8px}
+  html:not(.js) header .wrap{flex-wrap:wrap}
+  .js .menubtn{display:inline-grid}
+  .who{flex:1}
+  .who .cur{display:none}
+  .who span{font-size:13px}
+  .hright{gap:0;margin-right:-10px}
+  .js #mainnav{display:none;position:absolute;top:100%;left:0;right:0;width:auto;margin:0;flex-direction:column;flex-wrap:nowrap;gap:2px;padding:8px max(4vw,20px) 16px;border-radius:0;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 24px 32px -24px rgba(0,0,0,.35);max-height:calc(100vh - 66px);max-height:calc(100dvh - 66px);overflow-y:auto}
+  .js #mainnav.open{display:flex}
+  .js #mainnav a{flex:none;min-height:48px;padding:0 14px;margin:0 -14px;border-radius:12px;font-size:17px;color:var(--ink)}
+  .js #mainnav a.on{background:var(--chip)}
+  .js #mainnav .thumb{display:none}
+}
+@media(max-width:400px){#share{display:none}.who strong,header .who strong,header.compact .who strong{font-size:19px}}
+@media(max-width:860px),(pointer:coarse){
+  .who{min-height:44px}
+  .hero .photo{animation:none}
+  .citem .btn,.citem>a{min-height:44px}
+  .citem{gap:8px}
+  .citem>a:not(.btn){display:flex;align-items:center}
+  .artnote a{display:inline-block;padding:11px 0}
+  .jlogo small{font-size:12px}
+}
+@media(max-width:600px){
+  .hero{padding:32px 0 40px}
+  h1{font-size:clamp(32px,9.6vw,42px);text-wrap:wrap}
+  h1 .hi{margin-bottom:12px}
+  h1 .rot{display:block} /* own line, so the changing word never reflows the heading */
+  .loc{margin-top:20px;font-size:17px}
+  .hello{margin-top:24px;gap:10px}
+  .hello h2{flex-basis:100%}
+  .photo{margin-inline:auto!important;max-width:340px}
+  .statgrid div{display:flex;align-items:center;gap:16px}
+  .statgrid dt{flex:none;min-width:32px;font-size:44px}
+  .statgrid dd{margin:0;max-width:none;font-size:15px}
+  .bio p:first-child{font-size:21px}
+  .art{padding:20px}
+  .controls{margin-bottom:32px}
+  #filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;border-radius:26px}
+  #filters button{justify-content:center;padding:0 4px}
+  .spine{padding-left:24px}
+  .card{margin-bottom:12px}
+  .card::before{left:-33px;top:28px}
+  .chead{flex-wrap:nowrap;gap:14px;padding:16px}
+  .mark{width:44px;height:44px}
+  .right{order:0;width:auto;align-self:center}
+  .right .badge{display:none} /* the chapter label and filters already say this */
+  .more .inner{margin:0 16px 16px}
+  .group + .group{margin-top:32px}
+  .faq summary{font-size:20px}
+}
 </style>
 </head>
 <body>
@@ -312,7 +380,7 @@ header.compact .who strong{font-size:20px}
 
 <header>
   <div class="wrap">
-    <a class="who" href="#top"><span><strong>Gobi Jegarajasingham</strong><span>Currently: Co-founder &amp; CEO, JEGASEC</span></span></a>
+    <a class="who" href="#top"><span><strong>Gobi Jegarajasingham</strong><span><span class="cur">Currently: </span>Co-founder &amp; CEO, JEGASEC</span></span></a>
     <nav class="pills" aria-label="Primary" id="mainnav">
       <a class="on" href="#top">Home</a>
       <a href="#about">About</a>
@@ -328,6 +396,9 @@ header.compact .who strong{font-size:20px}
       <button type="button" class="iconbtn" id="theme" aria-label="Switch light or dark mode">
         <svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
         <svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button type="button" class="iconbtn menubtn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="mainnav">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="m-open" d="M4 7h16M4 12h16M4 17h16"/><path class="m-close" d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
     </div>
   </div>
@@ -722,6 +793,12 @@ header.compact .who strong{font-size:20px}
   ['bShort','bLong'].forEach(id => $(id).addEventListener('click', thumbs));
 
   const hdr = document.querySelector('header');
+  const menuBtn = $('menu'), menuNav = $('mainnav');
+  const setMenu = on => { menuNav.classList.toggle('open', on); menuBtn.setAttribute('aria-expanded', on); menuBtn.setAttribute('aria-label', on ? 'Close menu' : 'Menu'); };
+  menuBtn.addEventListener('click', () => setMenu(!menuNav.classList.contains('open')));
+  menuNav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('click', e => { if (!hdr.contains(e.target)) setMenu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && menuNav.classList.contains('open')) { setMenu(false); menuBtn.focus(); } });
   const onScroll = () => hdr.classList.toggle('compact', scrollY > 40);
   addEventListener('scroll', onScroll, {passive:true}); onScroll();
   const secIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('drawn'); secIO.unobserve(e.target); } }), {threshold:.4});
